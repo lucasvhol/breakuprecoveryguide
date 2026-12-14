@@ -1,6 +1,6 @@
 @charset "utf-8";
 
-a {outline: 0;}
+
 p, h5 {margin: 0;
 	padding: 0;
 	border: 0;
@@ -237,13 +237,13 @@ body {
 		padding-top: 0.3em;}
 	
 	.lang_russki section#Support {line-height: 1.3em;}	
-	.lang_russki #Support #sectionTitle_line{margin-bottom: -0.55em;}
+	.lang_russki #Support .sectionTitle_line{margin-bottom: -0.55em;}
 	
-	.lang_russki #DrugsAlcohol #sectionTitle_line{margin-bottom: -0.5em;}
+	.lang_russki #DrugsAlcohol .sectionTitle_line{margin-bottom: -0.5em;}
 	.lang_russki section#DrugsAlcohol {line-height: 1.3em;}	
 	
 	
-	.lang_russki #PaidGuides #sectionTitle_line{margin-bottom: -0.5em;}
+	.lang_russki #PaidGuides .sectionTitle_line{margin-bottom: -0.5em;}
 	.lang_russki section#PaidGuides {line-height: 1.3em;}	
 	
 	
@@ -269,28 +269,28 @@ body {
 	.lang_espanol section#Full_BreakupRecovery_Guide h3
 		{margin-bottom: 0.8em;}
 
-	.lang_portugues #RemoveAllTraces #sectionTitle_line{margin-bottom: -0.5em;}
+	.lang_portugues #RemoveAllTraces .sectionTitle_line{margin-bottom: -0.5em;}
 	.lang_portugues section#RemoveAllTraces {line-height: 1.4em;}	
 
-	.lang_portugues #Closure #sectionTitle_line{margin-bottom: 0.5em;}
+	.lang_portugues #Closure .sectionTitle_line{margin-bottom: 0.5em;}
 	.lang_portugues section#Closure {line-height: 1.5em;}	
 		
 		
-	.lang_portugues #ExTheOnlyOne #sectionTitle_line{margin-bottom: -1.5em;}
+	.lang_portugues #ExTheOnlyOne .sectionTitle_line{margin-bottom: -1.5em;}
 	.lang_portugues section#ExTheOnlyOne {line-height: 1.3em;}	
 	
 	
 	
-	.lang_portugues #ExWithNewPerson #sectionTitle_line{margin-bottom: -0.7em;}
+	.lang_portugues #ExWithNewPerson .sectionTitle_line{margin-bottom: -0.7em;}
 	.lang_portugues section#ExWithNewPerson {line-height: 1.4em;}	
 	
-	.lang_portugues #Activities #sectionTitle_line{margin-bottom: -0.3em;}
+	.lang_portugues #Activities .sectionTitle_line{margin-bottom: -0.3em;}
 	.lang_portugues section#Activities {line-height: 1.45em;}	
 	
-	.lang_portugues #ReboundRelationships #sectionTitle_line{margin-bottom: -0.1em;}
+	.lang_portugues #ReboundRelationships .sectionTitle_line{margin-bottom: -0.1em;}
 	.lang_portugues section#ReboundRelationships {line-height: 1.45em;}	
 	
-	.lang_portugues #PaidGuides #sectionTitle_line{margin-bottom: -0.1em;}
+	.lang_portugues #PaidGuides .sectionTitle_line{margin-bottom: -0.1em;}
 	.lang_portugues section#PaidGuides {line-height: 1.45em;}
 	
 
@@ -374,11 +374,11 @@ header {
 	
 	padding: 		0.2em 0.5em 0.1em 0.5em;
 	
-	-webkit-transition: all 0.5s ease-in-out;
-	-moz-transition: 	all 0.53s ease-in-out;
-	-ms-transition: 	all 0.5s ease-in-out;
-	-o-transition: 		all 0.5s ease-in-out;
-	transition: 		all 0.5s ease-in-out;
+	-webkit-transition: background-color 0.5s ease-in-out;
+	-moz-transition: background-color 0.53s ease-in-out;
+	-ms-transition: background-color 0.5s ease-in-out;
+	-o-transition: background-color 0.5s ease-in-out;
+	transition: background-color 0.5s ease-in-out;
 
 	}
 
@@ -494,11 +494,11 @@ section {
 	height: 525px;
 	position: relative;
 	
-	-webkit-transition: all 0.5s ease-in-out;
-	-moz-transition: 	all 0.53s ease-in-out;
-	-ms-transition: 	all 0.5s ease-in-out;
-	-o-transition: 		all 0.5s ease-in-out;
-	transition: 		all 0.5s ease-in-out;
+	-webkit-transition: background-color 0.5s ease-in-out;
+	-moz-transition: background-color 0.53s ease-in-out;
+	-ms-transition: background-color 0.5s ease-in-out;
+	-o-transition: background-color 0.5s ease-in-out;
+	transition: background-color 0.5s ease-in-out;
 }
 
 
@@ -544,7 +544,7 @@ section:active {
 	
 	
 .sectionImgPadder{
-	background-color: none;
+	background-color: transparent;
 	
 	
 
@@ -702,7 +702,7 @@ h3 {
 	font-family: 'Marcellus SC', serif;
 	font-weight:bold;
 	text-decoration: none;
-	background-color: #none;
+	background-color: transparent;
 	
 }
 
@@ -730,7 +730,7 @@ h4 {
 	margin-top: 1em;
 	font-family: 'Marcellus SC', serif;
 	text-decoration: none;
-	background-color: #none;
+	background-color: transparent;
 	
 	webkit-column-break-before:always;
     -moz-column-break-before:always;
@@ -754,7 +754,7 @@ h4 {
 
 
 
-#sectionTitle_line{
+.sectionTitle_line{
 	border-top: thin dotted #493d13;
 	padding-top: 0.35em;
 	
@@ -781,20 +781,20 @@ article a{
 	text-decoration: none;
 	color: #622802;
 	border-bottom: 0.1em dotted #B78C6A;
-	-webkit-transition:	all 0.5s ease-in-out;  
-	-o-transition:		all 0.5s ease-in-out;  
-	transition:			all 0.5s ease-in-out;
-	-moz-transition:	all 0.5s ease-in-out;
+	-webkit-transition: background-color 0.5s ease-in-out;  
+	-o-transition: background-color 0.5s ease-in-out;  
+	transition: background-color 0.5s ease-in-out;
+	-moz-transition: background-color 0.5s ease-in-out;
 	}
 	
 
 article a:hover{
 	color: #be4d02;
 	border-bottom-color: #be4d02;
-	-webkit-transition:	all 0.5s ease-in-out;  
-	-o-transition:		all 0.5s ease-in-out;  
-	transition:			all 0.5s ease-in-out;
-	-moz-transition:	all 0.5s ease-in-out;
+	-webkit-transition: background-color 0.5s ease-in-out;  
+	-o-transition: background-color 0.5s ease-in-out;  
+	transition: background-color 0.5s ease-in-out;
+	-moz-transition: background-color 0.5s ease-in-out;
 	}
 
 h2{
@@ -808,7 +808,7 @@ h2{
 	font-family: 'Marcellus SC', serif;
 	font-weight:bold;
 	text-decoration: none;
-	background-color: #none;
+	background-color: transparent;
 	font-size: x-large;
 	line-height: 1.7em;
 	margin-top: -1em;
@@ -1070,11 +1070,11 @@ img.columnCenterImg.newp {border: 0.2em solid #e7c6a5;}
 	border-left: 	0.1em solid #c29470;
 	border-bottom: 	0.1em solid #ffeed3;
 	/*#ffeed3; */
-	-webkit-transition: all .5s ease-in;
-	-moz-transition: all .5s ease-in;
-	-o-transition: all .5s ease-in;
-	-ms-transition: all .5s ease-in;
-	transition: all .2s ease-in;
+	-webkit-transition: background-color .5s ease-in;
+	-moz-transition: background-color .5s ease-in;
+	-o-transition: background-color .5s ease-in;
+	-ms-transition: background-color .5s ease-in;
+	transition: background-color .2s ease-in;
    -webkit-transition-property: all;
    -webkit-transition-duration: .5s;
    -webkit-transition-timing-function: ease-in;
@@ -1091,11 +1091,11 @@ img.columnCenterImg.newp {border: 0.2em solid #e7c6a5;}
 
 	padding: 		4.6em 0.5em 0.6em 0.5em;
 	
-	-webkit-transition: all 0.9s ease-in-out;
-	-moz-transition: 	all 0.9s ease-in-out;
-	-ms-transition: 	all 0.9s ease-in-out;
-	-o-transition: 		all 0.9s ease-in-out;
-	transition: 		all 0.9s ease-in-out;
+	-webkit-transition: background-color 0.9s ease-in-out;
+	-moz-transition: background-color 0.9s ease-in-out;
+	-ms-transition: background-color 0.9s ease-in-out;
+	-o-transition: background-color 0.9s ease-in-out;
+	transition: background-color 0.9s ease-in-out;
 
 	}
 
@@ -1149,19 +1149,19 @@ footer a{
 	color: #B78C6A;
 	text-decoration: none;
 	border-bottom: 0.1em dotted #B78C6A;
-	-webkit-transition:	all 1.0s ease-in-out;  
-	-o-transition:		all 1.0s ease-in-out;  
-	transition:			all 1.0s ease-in-out;
-	-moz-transition:	all 1.0s ease-in-out;
+	-webkit-transition: background-color 1.0s ease-in-out;  
+	-o-transition: background-color 1.0s ease-in-out;  
+	transition: background-color 1.0s ease-in-out;
+	-moz-transition: background-color 1.0s ease-in-out;
 }
 
 footer a:hover{
 	color: #be4d02;
 	border-bottom-color: #be4d02;
-	-webkit-transition:	all 1.0s ease-in-out;  
-	-o-transition:		all 1.0s ease-in-out;  
-	transition:			all 1.0s ease-in-out;
-	-moz-transition:	all 1.0s ease-in-out;
+	-webkit-transition: background-color 1.0s ease-in-out;  
+	-o-transition: background-color 1.0s ease-in-out;  
+	transition: background-color 1.0s ease-in-out;
+	-moz-transition: background-color 1.0s ease-in-out;
 	}
 
 
@@ -1565,5 +1565,5 @@ section p {
 #archive-notice a:hover {
     color: #007bff;
     border-bottom-color: #007bff;
-    transition: all 0.3s ease-in-out;
+    transition: background-color 0.3s ease-in-out;
 }
