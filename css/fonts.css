@@ -1,2 +1,16 @@
-@font-face{font-family:Junge;src:url('../assets/wh2PLWhxorCuNQKW1uOhrw.ttf') format('truetype');font-display:swap;}
-@font-face{font-family:'Marcellus SC';src:url('../assets/_jugwxhkkynrvsfrxVx8gT0LW-43aMEzIO6XUTLjad8.woff2') format('woff2');font-display:swap;}
+/* Verified full TrueType files from the preserved original font stylesheets.
+   Both contain the Latin characters used by English, Spanish and Portuguese. */
+@font-face {
+  font-family: 'Junge';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/gokgH670Gl1lUpAatBQ.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Marcellus SC';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/ke8iOgUHP1dg-Rmi6RWjbLE_htaZ.ttf') format('truetype');
+  font-display: swap;
+}
