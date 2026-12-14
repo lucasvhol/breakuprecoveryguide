@@ -58,6 +58,9 @@ def clean_link(page, soup, el, attr, loc):
     value = el.get(attr, "").strip()
     if not value:
         return
+    if page.parent.name == "pt" and value == "PainOfRejectionIsReal_en.html":
+        value = "PainOfRejectionIsReal.html"
+        el[attr] = value
     if value.startswith("/web/"):
         # Wayback replay paths are not hosted by GitHub Pages.
         if el.name == "a":
