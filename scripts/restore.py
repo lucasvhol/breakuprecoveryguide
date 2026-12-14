@@ -33,7 +33,7 @@ def notice(soup, text):
     return tag(soup, "p", text, **{"class": "archive-message"})
 
 def set_meta(soup, key, value, prop="name"):
-    for el in soup.head.find_all("meta", attrs={prop:key}):
+    for el in soup.find_all("meta", attrs={prop:key}):
         el.decompose()
     soup.head.append(tag(soup, "meta", **{prop:key, "content":value}))
 
@@ -300,7 +300,7 @@ def restore(page):
     skip=tag(soup,"a",loc["skip"],href="#main-content",**{"class":"skip-link"})
     if soup.find(id="main-content"):soup.body.insert(0,skip)
     soup.head.insert(0,tag(soup,"meta",charset="utf-8"))
-    for el in soup.head.find_all("meta",attrs={"name":"viewport"}):el.decompose()
+    for el in soup.find_all("meta",attrs={"name":"viewport"}):el.decompose()
     soup.head.append(tag(soup,"meta",name="viewport",content="width=device-width, initial-scale=1"))
     soup.head.append(tag(soup,"meta",id="archive-restoration-v2",name="generator",content="Static archive restoration"))
     for el in soup.head.find_all("link",rel=["canonical","alternate","icon","shortcut icon"]):
@@ -316,11 +316,13 @@ def restore(page):
     title=heading.get_text(" ",strip=True) if heading else loc["title"]
     if soup.title:soup.title.string=title if loc["title"].lower() in title.lower() else title+" | "+loc["title"]
     else:soup.head.append(tag(soup,"title",title))
-    desc=soup.head.find("meta",attrs={"name":"description"})
+    desc=soup.find("meta",attrs={"name":"description"})
     if not desc or not desc.get("content") or key!="en":
         first=soup.select_one("main article p:not(.archive-message), main .description")
         summary=" ".join(first.get_text(" ",strip=True).split())[:155] if first else loc["archive"]
         set_meta(soup,"description",summary)
+    else:
+        set_meta(soup,"description",desc["content"])
     set_meta(soup,"og:title",soup.title.get_text(),"property")
     set_meta(soup,"og:description",soup.head.find("meta",attrs={"name":"description"})["content"],"property")
     set_meta(soup,"og:url",href_for(page),"property")
@@ -352,7 +354,7 @@ def main():
     all_html="\n".join(p.read_text(encoding="utf-8") for p in PAGES)
     for rel in ("assets/BURecov_style.css","assets/Braizas.js","js/Braizas.js","js/ruffle.js","js/wombat.js","js/bundle-playback.js","js/fg_captcha_validator.js","js/gen_validatorv31.js","js/typ.min.js","js/tm.min.js","js/athena.js","css/banner-styles.css","css/iconochive.css","images/show-captcha.php","assets/pixel.gif"):
         path=ROOT/rel
-        if path.is_file() and path.name not in all_html:
+        if path.is_file() and rel not in all_html and (path.name not in all_html or rel=="assets/BURecov_style.css"):
             path.unlink()
 
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"
