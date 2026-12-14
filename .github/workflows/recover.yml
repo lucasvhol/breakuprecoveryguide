@@ -1,0 +1,31 @@
+name: Historical recovery
+on:
+  push:
+    branches: [historical-recovery]
+    paths:
+      - scripts/recover_archive.py
+      - docs/recovery-targets.json
+      - tests/test_recover_archive.py
+      - .github/workflows/recover.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: python -m unittest discover -s tests -p 'test_recover_archive.py'
+      - run: python scripts/recover_archive.py --out recovery-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-review
+          path: recovery-review/
+          if-no-files-found: ignore
+          retention-days: 7

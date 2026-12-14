@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "source_commit": "27f51552985a527f99e66e59c048466f46e1fa25",
+  "targets": [
+    {
+      "id": "user_image_8466974745204846",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_8466974745204846.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_3268239522724304",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_3268239522724304.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_52901075395037169",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_52901075395037169.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_38030",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_38030.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_89372",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_89372.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_860687297411272",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_860687297411272.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_86491373043342267",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_86491373043342267.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_92543",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_92543.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "user_image_31597",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_31597.jpg",
+      "capture_hint": "20180516025802",
+      "page": "pt/Comments.html"
+    },
+    {
+      "id": "interpreting_contact_from_ex",
+      "kind": "image",
+      "url": "http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg",
+      "capture_hint": "20170420093741",
+      "page": "en/es/pt/InterpretationOfCommunication.html"
+    },
+    {
+      "id": "es-comments-1",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-2",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=2",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-3",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=3",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-4",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=4",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-5",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=5",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-6",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=6",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-7",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=7",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-8",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=8",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-9",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=9",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-10",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=10",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-11",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=11",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-12",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=12",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-13",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=13",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-14",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=14",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-15",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=15",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-16",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=16",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-17",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=17",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-18",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=18",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-19",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=19",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-20",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=20",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-21",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=21",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-22",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=22",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-23",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=23",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-24",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=24",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-25",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=25",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-26",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=26",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-27",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=27",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-28",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=28",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-29",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=29",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-30",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=30",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-31",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=31",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "es-comments-32",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_es?page=32",
+      "capture_hint": "20180516031144",
+      "lang": "es",
+      "page": "es/Comments.html"
+    },
+    {
+      "id": "en-comments-1",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments",
+      "capture_hint": "20170502150324",
+      "lang": "en",
+      "page": "en/Comments.html"
+    },
+    {
+      "id": "pt-comments-1",
+      "kind": "comments",
+      "url": "http://www.breakuprecoveryguide.com/Comments_pt",
+      "capture_hint": "20180516025802",
+      "lang": "pt",
+      "page": "pt/Comments.html"
+    }
+  ]
+}
