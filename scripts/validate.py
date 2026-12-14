@@ -7,12 +7,14 @@ import sys
 from bs4 import BeautifulSoup
 import html5lib
 from collections import Counter
+from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]
 LANG={"en":"en","es":"es","pt":"pt-BR"}
 pages=[ROOT/"index.html"]+sorted(p for k in LANG for p in (ROOT/k).glob("*.html"))
 errors=[]
 warnings=[]
+checked_images=set()
 def fail(p,message):errors.append(f"{p.relative_to(ROOT)}: {message}")
 def warn(p,message):warnings.append(f"{p.relative_to(ROOT)}: {message}")
 def check_url(p, value, soup=None):
@@ -28,7 +30,15 @@ def check_url(p, value, soup=None):
         return
     target=(p.parent/unquote(u.path)).resolve() if not u.path.startswith("/") else (ROOT/unquote(u.path).lstrip("/")).resolve()
     if target.is_dir():target=target/"index.html"
-    if not target.is_relative_to(ROOT) or not target.is_file():fail(p,f"missing resource {value}")
+    if not target.is_relative_to(ROOT) or not target.is_file():
+        fail(p,f"missing resource {value}")
+        return
+    if target.suffix.lower() in (".jpg",".jpeg",".png",".gif",".webp") and target not in checked_images:
+        checked_images.add(target)
+        try:
+            with Image.open(target) as im:im.verify()
+        except (OSError, ValueError) as exc:
+            fail(p,f"invalid image file {value}: {exc}")
 
 for p in pages:
     raw=p.read_text(encoding="utf-8")
@@ -47,6 +57,10 @@ for p in pages:
     if len(soup.select('meta[name=viewport]'))!=1:fail(p,"missing or duplicate viewport")
     for ident,n in Counter(e["id"] for e in soup.select("[id]")).items():
         if n>1:fail(p,f"duplicate id {ident}")
+    for lst in soup.select("ul,ol"):
+        for child in lst.find_all(True, recursive=False):
+            if child.name not in ("li","script","template"):
+                fail(p,f"invalid direct list child: {child.name}")
     for e in soup.select("img"):
         if not e.has_attr("alt"):fail(p,"image missing alt")
     for e in soup.find_all(True):

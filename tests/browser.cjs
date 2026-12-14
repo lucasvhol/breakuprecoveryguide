@@ -46,7 +46,7 @@ async function check(page, name, width, engine, capture){
  if(engine==="chromium"&&width===390){
    await injectAxe(page);
    const violations=await getViolations(page);
-   report.push({page:name,accessibility:violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length}))});
+   report.push({page:name,accessibility:violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))});
    for(const v of violations){
      if(v.id==="heading-order"||v.impact==="serious"||v.impact==="critical")issues.push("Accessibility: "+v.id+" ("+v.nodes.length+")");
    }

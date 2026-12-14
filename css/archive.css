@@ -114,3 +114,12 @@ body .main > section:not(.archive-panel) p:last-child { margin-bottom:0; }
   #languages { justify-content:center; font-size:.95rem; }
   .main:has(> section:not(.archive-panel)) { padding-inline:.65rem; }
 }
+
+/* Phase 7 stabilization: accessible archival placeholders and selector contrast. */
+.container .footer a { color:#493d13!important; text-decoration:underline; font-weight:700; }
+.container .footer p { font-size:1rem!important; }
+.container .language-link { color:#362507; font-size:1rem; }
+.container .language-link:hover, .container .language-link:focus-visible { color:#362507; }
+article img.archive-image-placeholder { opacity:.8; border:0; }
+article .commentPadder img.archive-image-placeholder { width:7.5rem; height:7.5rem; max-width:100%; }
+article img.picBetweenColumnBreak.archive-image-placeholder { width:min(100%,18rem); height:auto; }

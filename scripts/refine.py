@@ -4,6 +4,7 @@ from pathlib import Path
 import argparse
 import re
 from bs4 import BeautifulSoup, Tag
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [ROOT / "index.html"] + sorted(
@@ -22,10 +23,65 @@ def standalone_image(node):
             return children[0]
     return None
 
+UNRECOVERED_IMAGES = [
+    "interpreting_contact_from_ex.jpg",
+    "user_image_860687297411272.jpg",
+    "user_image_86491373043342267.jpg",
+    "user_image_92543.jpg",
+    "user_image_31597.jpg"
+]
+IMAGE_NOTICES = {
+    "en": "Original illustration unavailable in the archive",
+    "es": "Ilustración original no disponible en el archivo",
+    "pt-BR": "Ilustração original indisponível no arquivo",
+}
+
+def original_image_source(img):
+    return img.get("data-original-src", img.get("src", ""))
+
+def repair_archival_images(soup, main):
+    # These files are archived HTML error/redirect responses, not JPEGs.
+    # Retain the original reference and show an explicit, neutral placeholder.
+    for img in main.find_all("img"):
+        original = original_image_source(img)
+        filename = Path(urlsplit(original).path).name
+        if filename not in UNRECOVERED_IMAGES:
+            continue
+        img["data-original-src"] = original
+        is_comment = filename.startswith("user_image_")
+        img["src"] = "../images/archived-avatar-unavailable.svg" if is_comment else "../images/archived-illustration-unavailable.svg"
+        img["alt"] = "" if is_comment else IMAGE_NOTICES.get(soup.html.get("lang"), IMAGE_NOTICES["en"])
+        if is_comment:
+            img["width"], img["height"] = "120", "120"
+        else:
+            img["width"], img["height"] = "360", "160"
+        classes = list(img.get("class", []))
+        if "archive-image-placeholder" not in classes:
+            img["class"] = classes + ["archive-image-placeholder"]
+
+def repair_lists(soup, main):
+    # Standalone artwork is not a list item. Split the list around the image
+    # without reordering prose, adding a fake bullet, or changing list text.
+    for lst in list(main.find_all("ul")):
+        for img in list(lst.find_all("img", recursive=False)):
+            parent = img.parent
+            following = list(img.next_siblings)
+            second = soup.new_tag("ul", attrs=dict(parent.attrs))
+            second.attrs.pop("id", None)
+            for node in following:
+                second.append(node.extract())
+            parent.insert_after(img.extract())
+            if second.find("li", recursive=False):
+                img.insert_after(second)
+            if not parent.find("li", recursive=False):
+                parent.decompose()
+
 def normalize(soup):
     main = soup.find("main")
     if not main:
         return
+    repair_archival_images(soup, main)
+    repair_lists(soup, main)
     # Keep the old heading level as a class for styling and auditability,
     # but expose a continuous, meaningful hierarchy to assistive technology.
     previous = 0
@@ -92,12 +148,12 @@ def update(page, check=False):
         raise ValueError(f"Run scripts/restore.py before refining {page}")
     main = soup.find("main")
     original_text = list(main.stripped_strings) if main else []
-    original_images = sorted(i.get("src", "") for i in soup.find_all("img"))
+    original_images = sorted(original_image_source(i) for i in soup.find_all("img"))
     before = str(soup)
     normalize(soup)
     if main and list(main.stripped_strings) != original_text:
         raise ValueError(f"Article text changed in {page}")
-    if sorted(i.get("src", "") for i in soup.find_all("img")) != original_images:
+    if sorted(original_image_source(i) for i in soup.find_all("img")) != original_images:
         raise ValueError(f"Image inventory changed in {page}")
     after = str(soup)
     if before == after:
