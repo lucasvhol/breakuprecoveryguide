@@ -41,6 +41,37 @@ async function check(page, name, width, engine, capture){
      if(!img.closest(".commentPadder") && Math.abs((r.width/r.height)/(img.naturalWidth/img.naturalHeight)-1)>.1)findings.push("Distorted illustration: "+img.getAttribute("src"));
    }
    if(!document.fonts.check('17px Junge')||!document.fonts.check('20px "Marcellus SC"'))findings.push("Reading font not loaded");
+
+   const masthead=document.querySelector("header:has(> #Logo)");
+   if(masthead){
+     const bounds=masthead.getBoundingClientRect();
+     const logo=masthead.querySelector("#Logo img");
+     const logoRect=logo?.getBoundingClientRect();
+     if(!logoRect||logoRect.width<50||logoRect.height<15||!logo.complete||!logo.naturalWidth)findings.push("Logo is not visible or failed to load");
+     if(getComputedStyle(masthead.querySelector("#LogoMiddle")).backgroundColor!=="rgba(0, 0, 0, 0)")findings.push("Logo background is not transparent");
+     const languages=[...masthead.querySelectorAll("#languages a")];
+     if(languages.length!==3||languages.filter(a=>a.hasAttribute("aria-current")).length!==1)findings.push("Incorrect language selection");
+     for(const a of languages){
+       const r=a.getBoundingClientRect();
+       if(r.height<43||r.top<bounds.top-1||r.bottom>bounds.bottom+1||r.left<bounds.left-1||r.right>bounds.right+1)findings.push("Clipped or undersized language control: "+a.textContent);
+     }
+     const nav=masthead.querySelector(".language-navigation")?.getBoundingClientRect();
+     if(logoRect&&nav&&logoRect.right>nav.left+1&&logoRect.left<nav.right-1&&logoRect.bottom>nav.top+1&&logoRect.top<nav.bottom-1)findings.push("Logo overlaps language controls");
+   }
+   const first=document.querySelector("main > #Aftermath"), second=document.querySelector("main > #Full_BreakupRecovery_Guide");
+   if(first&&second){
+     const a=first.getBoundingClientRect(),b=second.getBoundingClientRect();
+     if(Math.abs(a.width-b.width)>2)findings.push("Unequal homepage card widths");
+     if(innerWidth>580){
+       if(Math.abs(a.top-b.top)>2||Math.abs(a.height-b.height)>2)findings.push("Homepage cards not aligned");
+       if(Math.abs((a.left+b.right)/2-innerWidth/2)>3)findings.push("Homepage cards not centered");
+     }else if(b.top<a.bottom-1)findings.push("Homepage cards overlap on mobile");
+   }
+   for(const a of document.querySelectorAll("#bottomNav a")){
+     const r=a.getBoundingClientRect();
+     if(r.height<43||r.height>80)findings.push("Invalid topic button height: "+r.height+" "+a.textContent);
+     if(r.left<0||r.right>innerWidth+1)findings.push("Topic button outside viewport");
+   }
    return findings;
  });
  if(engine==="chromium"&&width===390){
@@ -55,6 +86,13 @@ async function check(page, name, width, engine, capture){
    const output=path.join(snapshotDir,String(width),name.replaceAll("/","__").replace(".html",".png"));
    fs.mkdirSync(path.dirname(output),{recursive:true});
    await page.screenshot({path:output,animations:"disabled"});
+   if(/(?:ImmediateAftermath|Topics)\.html$/.test(name)){
+     const nav=page.locator("#bottomNav");
+     if(await nav.count()){
+       await nav.scrollIntoViewIfNeeded();
+       await nav.screenshot({path:output.replace(".png","-navigation.png"),animations:"disabled"});
+     }
+   }
    if(name.includes("ImmediateAftermath")||name.includes("NoContact")||name.includes("Intro")){
      const title=page.locator("main h1");
      await title.evaluate(e=>e.scrollIntoView({block:"start"}));

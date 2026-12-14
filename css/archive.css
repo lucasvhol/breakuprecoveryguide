@@ -123,3 +123,245 @@ body .main > section:not(.archive-panel) p:last-child { margin-bottom:0; }
 article img.archive-image-placeholder { opacity:.8; border:0; }
 article .commentPadder img.archive-image-placeholder { width:7.5rem; height:7.5rem; max-width:100%; }
 article img.picBetweenColumnBreak.archive-image-placeholder { width:min(100%,18rem); height:auto; }
+
+/* Navigation polish: a unified sepia masthead, centered landing choices,
+   and compact, accessible controls. Preserve original logo and artwork. */
+:root {
+  --masthead:#593c28;
+  --masthead-ink:#f8e7cf;
+  --nav-fill:#f1ddc1;
+  --nav-ink:#4e301d;
+  --nav-edge:#b58b65;
+  --nav-active:#754b2d;
+}
+#archive-notice {
+  width:min(calc(100% - 2rem),70rem);
+  margin:.65rem auto;
+  background:#f2e3ce;
+  color:#624329;
+  border:1px solid #c7a37d;
+  border-radius:.4rem;
+}
+header:has(> #Logo) {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1.5rem;
+  box-sizing:border-box;
+  width:100%;
+  padding:.9rem max(1rem,calc((100% - 70rem)/2));
+  margin:0 0 clamp(1.5rem,3vw,2.75rem);
+  background:var(--masthead);
+  color:var(--masthead-ink);
+  border-bottom:2px solid #a77f59;
+  line-height:1.4;
+}
+header #Logo {
+  flex:0 1 28rem;
+  min-width:0;
+  width:auto;
+  height:auto;
+  margin:0;
+  padding:0;
+}
+header #Logo #LogoMiddle {
+  background-color:transparent!important;
+  background-image:none!important;
+  border:0;
+  border-radius:0;
+  padding:0;
+  margin:0;
+  box-shadow:none;
+}
+header #Logo .home-logo { display:block; width:fit-content; max-width:100%; border-radius:.15rem; }
+header #Logo picture { display:block; }
+header #Logo img { width:auto; height:auto!important; max-width:min(100%,28rem); }
+header #Logo .home-logo:focus-visible { outline-color:var(--masthead-ink)!important; }
+header .language-navigation { flex:0 0 auto; min-width:0; }
+header #languages {
+  float:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:.3rem;
+  padding:.25rem;
+  margin:0;
+  width:auto;
+  border:1px solid #a77f59;
+  border-radius:.65rem;
+  background:#432c1e;
+  font-size:1rem;
+  line-height:1.25;
+}
+header #languages li { float:none; margin:0; padding:0; }
+header #languages li a:any-link {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-sizing:border-box;
+  min-height:44px;
+  padding:.5rem .85rem;
+  margin:0;
+  border:1px solid transparent;
+  border-radius:.4rem;
+  background:transparent;
+  color:var(--masthead-ink);
+  text-decoration:none;
+  line-height:1.25;
+  transition:background-color .15s ease,color .15s ease;
+}
+header #languages li a[aria-current="page"]:any-link {
+  background:var(--nav-fill);
+  color:var(--nav-ink);
+  border-color:var(--nav-edge);
+  font-weight:bold;
+  text-decoration:none;
+}
+header #languages li a:hover { background:#785333; color:#fff3df; }
+header #languages li a[aria-current="page"]:hover { background:#f9e9d1; color:var(--nav-ink); }
+header #languages li a:focus-visible { outline-color:var(--masthead-ink)!important; outline-offset:1px; }
+
+/* Two choices are their own two-column layout, never a partially filled
+   auto-fit topic grid. Both remain equal-height on wide screens. */
+.main:has(> #Aftermath):has(> #Full_BreakupRecovery_Guide) {
+  max-width:51rem;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.3rem;
+  padding-inline:1rem;
+  margin-inline:auto;
+}
+.main:has(> #Aftermath):has(> #Full_BreakupRecovery_Guide) > .page-title { margin-bottom:.45rem; }
+body .main > section:not(.archive-panel) {
+  background-color:#f1ddc4;
+  border:1px solid #c39c73;
+  border-radius:.65rem;
+  padding:0;
+  box-shadow:0 2px 5px rgba(79,47,25,.08);
+  transition:background-color .15s ease,border-color .15s ease,box-shadow .15s ease;
+}
+body .main > section:not(.archive-panel):hover {
+  background-color:#f8e6cf;
+  border-color:#986b45;
+  box-shadow:0 4px 12px rgba(79,47,25,.12);
+}
+body .main > section:not(.archive-panel) > a:any-link {
+  display:flex;
+  flex-direction:column;
+  box-sizing:border-box;
+  padding:1.2rem;
+  color:#57351e;
+  text-decoration:none;
+  border-radius:.6rem;
+  min-height:100%;
+  height:auto;
+}
+body .main > section:not(.archive-panel) > a:focus-visible {
+  outline-offset:3px;
+}
+body .main > section:not(.archive-panel) .sectionImgPadder {
+  flex:none;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/3;
+  max-height:13rem;
+  margin:0 auto 1rem;
+}
+body .main > :is(#Aftermath,#Full_BreakupRecovery_Guide) .sectionImgPadder {
+  max-height:15rem;
+}
+body .main > section:not(.archive-panel) .archive-heading {
+  display:block;
+  color:#55351e;
+  font-size:1.35rem;
+  line-height:1.3;
+  margin:0 0 .9rem;
+  padding:0 0 .8rem;
+  border-bottom:1px solid #c7a37d;
+  text-align:center;
+}
+body .main > section:not(.archive-panel) .sectionTitle_line {
+  border:0;
+  padding:0;
+  margin:0;
+}
+body .main > section:not(.archive-panel) p { color:inherit; line-height:1.65; }
+
+/* Put the border and padding on the actual link, not the list wrapper.
+   Legacy a:link padding of 4.6em was responsible for the empty upper area. */
+#bottomNav {
+  display:block;
+  width:min(calc(100% - 2rem),var(--reading-width));
+  box-sizing:border-box;
+  margin:1.25rem auto 0;
+  padding:0;
+}
+#bottomNav ul {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  justify-content:center;
+  width:100%;
+  gap:.55rem;
+  margin:0;
+  padding:0;
+  line-height:1.3;
+  font-size:1rem;
+}
+#bottomNav ul li, #bottomNav ul li:hover, #bottomNav ul li:active {
+  display:flex;
+  margin:0!important;
+  border:0;
+  padding:0;
+  border-radius:0;
+  background:none;
+  transition:none;
+}
+#bottomNav ul li a:any-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.55rem;
+  box-sizing:border-box;
+  min-height:44px;
+  padding:.65rem 1rem;
+  border:1px solid var(--nav-edge);
+  border-radius:.45rem;
+  background:var(--nav-fill);
+  color:var(--nav-ink);
+  line-height:1.35;
+  text-align:center;
+  text-decoration:none;
+  transition:background-color .15s ease,border-color .15s ease,color .15s ease;
+}
+#bottomNav #previous a::before, #bottomNav #next a::after {
+  content:"";
+  width:.45rem;
+  height:.45rem;
+  border-top:2px solid currentColor;
+  border-right:2px solid currentColor;
+  flex:none;
+}
+#bottomNav #previous a::before { transform:rotate(-135deg); }
+#bottomNav #next a::after { transform:rotate(45deg); }
+#bottomNav #next a:any-link { color:#fff2df; background:var(--nav-active); border-color:#754b2d; }
+#bottomNav ul li a:hover { background:#e5c9a6; border-color:#936841; color:var(--nav-ink); }
+#bottomNav #next a:hover { background:#5b3823; color:#fff2df; }
+body:has(#bottomNav) > footer { margin-top:1.75rem; }
+@media (max-width:760px) {
+  header:has(> #Logo) { flex-direction:column; gap:.75rem; padding:.85rem 1rem; }
+  header #Logo { flex:0 1 auto; width:min(100%,28rem); }
+  header #Logo .home-logo { margin-inline:auto; }
+  header .language-navigation { width:100%; }
+  header #languages { width:fit-content; max-width:100%; margin-inline:auto; }
+}
+@media (max-width:580px) {
+  .main:has(> #Aftermath):has(> #Full_BreakupRecovery_Guide) { grid-template-columns:minmax(0,1fr); max-width:29rem; }
+  body .main > section:not(.archive-panel) > a:any-link { padding:1rem; }
+  #bottomNav ul { gap:.45rem; }
+  #bottomNav ul li a:any-link { padding:.6rem .8rem; }
+}
+@media (max-width:350px) {
+  header #languages li a:any-link { padding:.45rem .6rem; font-size:.95rem; }
+  header #languages { gap:.15rem; }
+}
