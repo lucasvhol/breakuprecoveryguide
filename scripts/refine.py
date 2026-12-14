@@ -24,7 +24,6 @@ def standalone_image(node):
     return None
 
 UNRECOVERED_IMAGES = [
-    "interpreting_contact_from_ex.jpg",
     "user_image_860687297411272.jpg",
     "user_image_86491373043342267.jpg",
     "user_image_92543.jpg",
