@@ -23,8 +23,8 @@ LANG = {
 PAGES = [ROOT / "index.html"] + sorted(p for k in LANG for p in (ROOT/k).glob("*.html"))
 REPORT = []
 
-def tag(soup, name, text=None, **attrs):
-    el = soup.new_tag(name, attrs=attrs)
+def tag(soup, element, text=None, **attrs):
+    el = soup.new_tag(element, attrs=attrs)
     if text is not None:
         el.string = text
     return el
@@ -41,7 +41,10 @@ def href_for(page):
     return BASE + page.relative_to(ROOT).as_posix()
 
 def resolve_local(page, url):
-    p = urlsplit(url)
+    try:
+        p = urlsplit(url)
+    except ValueError:
+        return None
     if p.scheme or p.netloc or not p.path:
         return None
     if p.path.startswith("/web/"):
@@ -113,7 +116,7 @@ def restore(page):
     key=page.parent.name if page.parent.name in LANG else "en"
     loc=LANG[key]
     is_root=page==ROOT/"index.html"
-    if soup.find(id="archive-restoration-v2"):
+    if soup.find("meta",attrs={"name":"generator","content":"Static archive restoration"}):
         return
     soup.html["lang"]=loc["lang"]
     for el in list(soup.find_all(["script","iframe","object","embed","form","input","textarea","select","button"])):
@@ -132,6 +135,7 @@ def restore(page):
         else:
             el.extract()
     for el in soup.find_all(True):
+        if el.parent is None or el.attrs is None: continue
         for attr in list(el.attrs):
             if attr.lower().startswith("on") or not re.fullmatch(r"[A-Za-z_:][A-Za-z0-9_.:-]*",attr):
                 del el[attr]
@@ -334,7 +338,23 @@ def restore(page):
     page.write_text(out+"\n",encoding="utf-8")
 
 def main():
+    # Preserve the primary legacy stylesheet, normalize selectors and eliminate
+    # the obsolete focus suppression. The new shared layer handles layout.
+    style=ROOT/"css"/"BURecov_style.css"
+    css=style.read_text(encoding="utf-8-sig")
+    css=css.replace("#sectionTitle_line",".sectionTitle_line").replace("a {outline: 0;}","")
+    css=re.sub(r"background-color:\s*(?:#none|none)\s*;", "background-color: transparent;", css)
+    css=re.sub(r"(?<=:)\s*all\s+(?=[0-9.]+s)", " background-color ", css)
+    style.write_text(css,encoding="utf-8")
     for p in PAGES:restore(p)
+    # Historical source remains available in Git history; remove dead runtime
+    # assets only after every restored page has ceased to reference them.
+    all_html="\n".join(p.read_text(encoding="utf-8") for p in PAGES)
+    for rel in ("assets/BURecov_style.css","assets/Braizas.js","js/Braizas.js","js/ruffle.js","js/wombat.js","js/bundle-playback.js","js/fg_captcha_validator.js","js/gen_validatorv31.js","js/typ.min.js","js/tm.min.js","js/athena.js","css/banner-styles.css","css/iconochive.css","images/show-captcha.php","assets/pixel.gif"):
+        path=ROOT/rel
+        if path.is_file() and path.name not in all_html:
+            path.unlink()
+
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("",ns)
     sm=ET.Element("{"+ns+"}urlset")
