@@ -1,7 +1,7 @@
 name: Archive validation
 on:
   push:
-    branches: [main, archive-modernization]
+    branches: [main, archive-modernization, visual-refinement]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-dev.txt
-      - run: python scripts/restore.py
+      - run: python scripts/refine.py --check
       - run: python scripts/validate.py
       - run: python -m compileall -q scripts
       - uses: actions/setup-node@v4
@@ -26,3 +26,10 @@ jobs:
       - run: |
           python -m http.server 8000 > /tmp/archive-server.log 2>&1 &
           node tests/browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-review
+          path: visual-artifacts/
+          if-no-files-found: ignore
+          retention-days: 14

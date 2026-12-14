@@ -352,6 +352,9 @@ def main():
     css=re.sub(r"(?<=:)\s*all\s+(?=[0-9.]+s)", " background-color ", css)
     style.write_text(css,encoding="utf-8")
     for p in PAGES:restore(p)
+    # Keep fresh restorations consistent with the committed visual refinement.
+    from refine import update as refine_page
+    for p in PAGES:refine_page(p)
     # Historical source remains available in Git history; remove dead runtime
     # assets only after every restored page has ceased to reference them.
     all_html="\n".join(p.read_text(encoding="utf-8") for p in PAGES)

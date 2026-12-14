@@ -37,6 +37,11 @@ for p in pages:
     if soup.html.get("lang")!=LANG.get(p.parent.name,"en"):fail(p,"incorrect page language")
     if len(soup.select("h1"))!=1:fail(p,"expected exactly one h1")
     if len(soup.select("main"))!=1:fail(p,"expected exactly one main landmark")
+    last_heading=0
+    for heading in soup.select("main h1,main h2,main h3,main h4,main h5,main h6"):
+        level=int(heading.name[1])
+        if level>last_heading+1:fail(p,f"skipped heading level: h{last_heading} to h{level}")
+        last_heading=level
     if len(soup.select('link[rel=canonical]'))!=1:fail(p,"missing or duplicate canonical")
     if len(soup.select('meta[name=description]'))!=1:fail(p,"missing or duplicate description")
     if len(soup.select('meta[name=viewport]'))!=1:fail(p,"missing or duplicate viewport")
