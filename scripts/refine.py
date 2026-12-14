@@ -36,7 +36,7 @@ def normalize(soup):
         else:
             if old == 1:
                 level = 1
-            elif h.find_parent("section", recursive=True) and h.find_parent("section").parent == main:
+            elif h.find_parent("section") and h.find_parent("section").parent == main:
                 level = 2
             elif old >= 4:
                 level = old - 2
