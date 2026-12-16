@@ -8,28 +8,55 @@ permissions:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - name: Query Wayback capture index
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - name: Retrieve indexed public comment pages for review
         shell: bash
         run: |
           python - <<'PY'
-          import json
-          from urllib.parse import urlencode
-          from urllib.request import Request, urlopen
-          for target in [
-              'breakuprecoveryguide.com/Comments*',
-              'www.breakuprecoveryguide.com/Comments*',
-              'breakuprecoveryguide.com/*comment*',
-              'www.breakuprecoveryguide.com/*comment*',
-          ]:
-              query = urlencode({'url':target,'output':'json','filter':'statuscode:200','collapse':'urlkey','fl':'original,timestamp,statuscode,mimetype','limit':'200'})
+          import json, hashlib, re, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import recover_archive as recovery
+          captures = [
+              ('en-1','20131210044043','http://www.breakuprecoveryguide.com/Comments'),
+              ('en-2','20141031234639','http://www.breakuprecoveryguide.com/Comments?page=2'),
+              ('en-3','20141031234805','http://www.breakuprecoveryguide.com/Comments?page=3'),
+              ('en-4','20141031234814','http://www.breakuprecoveryguide.com/Comments?page=4'),
+              ('en-5','20141031234820','http://www.breakuprecoveryguide.com/Comments?page=5'),
+              ('en-6','20141031234643','http://www.breakuprecoveryguide.com/Comments?page=6'),
+              ('en-7','20141031234649','http://www.breakuprecoveryguide.com/Comments?page=7'),
+              ('en-18','20141031234749','http://www.breakuprecoveryguide.com/Comments?page=18'),
+              ('en-19','20141031234753','http://www.breakuprecoveryguide.com/Comments?page=19'),
+              ('pt-2014','20140617061328','http://www.breakuprecoveryguide.com/Comments_pt'),
+          ]
+          out=Path('comment-review'); out.mkdir(exist_ok=True); results=[]
+          for name,ts,url in captures:
+              result={'id':name,'requested_timestamp':ts,'original_url':url}
               try:
-                  req = Request('https://web.archive.org/cdx/search/cdx?' + query, headers={'User-Agent':'BreakupRecoveryGuideArchive/1.0'})
-                  with urlopen(req, timeout=35) as response:
-                      data = response.read(524289)
-                  if len(data) > 524288: raise ValueError('Response too large')
-                  print(json.dumps({'target':target,'captures':json.loads(data)}), flush=True)
+                  raw,final,mime=recovery.get(f'https://web.archive.org/web/{ts}id_/{url}',timeout=25)
+                  actual,original=recovery.replay_identity(final,url)
+                  label,records=recovery.public_comments(raw,mime,name[:2])
+                  expected=int(name.split('-')[-1]) if name.startswith('en-') else 1
+                  if name.startswith('en-') and expected > 1:
+                      match=re.search(r'(?:page|página|pagina)\s*(\d+)\s*(?:of|de)',label,re.I)
+                      if not match or int(match.group(1)) != expected: raise ValueError('Pagination label does not match requested page')
+                  path=out/(name+'.json')
+                  path.write_text(json.dumps({'page_label':label,'records':records},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+                  result.update(status='candidate',timestamp=actual,final_url=final,source_sha256=hashlib.sha256(raw).hexdigest(),label=label,count=len(records),candidate=str(path.name),candidate_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
               except Exception as exc:
-                  print(json.dumps({'target':target,'error':str(exc)}), flush=True)
+                  result.update(status='unavailable_or_error',reason=str(exc)[:300])
+              results.append(result); print(json.dumps({k:v for k,v in result.items() if k != 'final_url'}),flush=True)
+          (out/'report.json').write_text(json.dumps(results,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
           PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: comment-capture-review
+          path: comment-review/
+          retention-days: 7
