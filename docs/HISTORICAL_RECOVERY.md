@@ -29,3 +29,24 @@ The source pages use `http://www.breakuprecoveryguide.com/Comments_es?page=N`. C
 - Page 26: capture `20160223031922`, 5 comments, source SHA-256 `53834ab501c38a97ad4acd25db042c3725f308ff4c3d3fa0f88029769cb34210`.
 
 The review artifact from [recovery run 49213394646](https://github.com/lucasvhol/breakuprecoveryguide/actions/runs/49213394646) contains per-target provenance and candidate hashes. The run's second attempt produced these results.
+
+## Additional English and Portuguese captures
+
+A later search of the public Wayback CDX index identified English comment captures from 2013 and 2014 and a Portuguese capture from 2014. The English page from 2013 contains 32 entries; pages 2–7 from 2014 contribute 60 additional entries. Pages 18–19 of the 2014 capture duplicate entries already in the 2013 page and were omitted by exact text hash. The three entries in the older Portuguese capture were already present. The 2017 English capture mentioned above remains a dynamic shell, but these older captures contain public comments.
+
+The English page now displays 92 distinct archived comments and replies, with capture labels. Two selected exchanges are translated into Brazilian Portuguese and explicitly labelled as new translations, with links to their English originals; they are not represented as original Portuguese submissions. The archive remains incomplete and older captures do not establish that every original comment was preserved.
+
+Source provenance:
+
+- en-1: capture `20131210044043`, 32 entries, source SHA-256 `8d8b1f6176e0b77c1a1f635cbdcea227984ef4bd0525194977cee57c05ed5f99`.
+- en-2: capture `20141031234639`, 10 entries, source SHA-256 `73f8fc4567f010885cbfb8a2956b513ffa1364453ce07fdb13c5671541f54020`.
+- en-3: capture `20141031234805`, 10 entries, source SHA-256 `a130a91d3b56d5aefbd37e6fe887c98ef4726344cefc7970b4897b6f9ed8ce46`.
+- en-4: capture `20141031234814`, 10 entries, source SHA-256 `3d550d2169c2f8eb0675a9fdc7b6c495cb901526c1cad6123d035086e2f6ab55`.
+- en-5: capture `20141031234820`, 10 entries, source SHA-256 `871c17b39443c9d666fa2bdb0f8b1eb39bb12a9534d7e057c7d002bc1e0ebe6d`.
+- en-6: capture `20141031234643`, 10 entries, source SHA-256 `9c661b7f52d829338d65ad4b4a94b780d96eaede1d6121ffdfd65dc522436e3e`.
+- en-7: capture `20141031234649`, 10 entries, source SHA-256 `ba5594c2c64e46f925352a7467613bcb0a3d7b4e00c19fccb67ad1ed580bfe94`.
+- en-18: capture `20141031234749`, 10 entries, source SHA-256 `56cb3505872cf04435597d68e8ee52875114703254a82af60d04ac646dfc6ce3`.
+- en-19: capture `20141031234753`, 3 entries, source SHA-256 `f6f45ec702bee3b59142544d89d5df39ff1132aa9706a63bfba3f8a84ef2d514`.
+- pt-2014: capture `20140617061328`, 3 entries, source SHA-256 `c576afa9f077ad05ab38dc4d299484e21d958527436bb09a690a8a1a076f831e`.
+
+The review artifact was produced by [investigation run 49926781198](https://github.com/lucasvhol/breakuprecoveryguide/actions/runs/49926781198). The indexed original URLs and capture timestamps are recorded in the run and its artifact; the source hashes above identify the retrieved HTML.
