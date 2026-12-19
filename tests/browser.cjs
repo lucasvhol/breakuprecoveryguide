@@ -11,6 +11,26 @@ const report=[];
 const failures=[];
 const snapshotDir=process.env.SCREENSHOT_DIR || "visual-artifacts";
 fs.mkdirSync(snapshotDir,{recursive:true});
+async function waitForPaint(page){
+ // An image can be decoded before Chromium has painted it to the compositor.
+ await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+}
+async function captureStable(page, target, output){
+ // Never accept the first screenshot by itself: an earlier artifact had decoded
+ // illustrations missing from the first tablet capture but visible in the next one.
+ let previous;
+ for(let attempt=0;attempt<5;attempt++){
+   await waitForPaint(page);
+   const current=await target.screenshot({animations:"disabled"});
+   if(previous&&current.equals(previous)){
+     fs.mkdirSync(path.dirname(output),{recursive:true});
+     fs.writeFileSync(output,current);
+     return;
+   }
+   previous=current;
+ }
+ throw new Error("Screenshot did not stabilize: "+output);
+}
 async function check(page, name, width, engine, capture){
  const response=await page.goto(base+"/"+name,{waitUntil:"load"});
  assert.equal(response.status(),200);
@@ -85,18 +105,18 @@ async function check(page, name, width, engine, capture){
  if(capture){
    const output=path.join(snapshotDir,String(width),name.replaceAll("/","__").replace(".html",".png"));
    fs.mkdirSync(path.dirname(output),{recursive:true});
-   await page.screenshot({path:output,animations:"disabled"});
+   await captureStable(page,page,output);
    if(/(?:ImmediateAftermath|Topics)\.html$/.test(name)){
      const nav=page.locator("#bottomNav");
      if(await nav.count()){
        await nav.scrollIntoViewIfNeeded();
-       await nav.screenshot({path:output.replace(".png","-navigation.png"),animations:"disabled"});
+       await captureStable(page,nav,output.replace(".png","-navigation.png"));
      }
    }
    if(name.includes("ImmediateAftermath")||name.includes("NoContact")||name.includes("Intro")){
      const title=page.locator("main h1");
      await title.evaluate(e=>e.scrollIntoView({block:"start"}));
-     await page.screenshot({path:output.replace(".png","-article.png"),animations:"disabled"});
+     await captureStable(page,page,output.replace(".png","-article.png"));
    }
  }
  for(const issue of issues)failures.push(engine+" "+width+" "+name+": "+issue);

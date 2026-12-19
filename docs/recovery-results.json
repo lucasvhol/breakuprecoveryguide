@@ -1,0 +1,995 @@
+{
+  "schema_version": 1,
+  "reviewed_commit": "3b7d178a024abec32c82cef8e4b48a6bfe8db445",
+  "runs": [
+    {
+      "run": 49213394646,
+      "artifact": 16718016253,
+      "attempt": 1,
+      "summary": {
+        "candidate": 3,
+        "not_attempted": 29,
+        "retrieval_error": 3,
+        "unavailable": 9
+      },
+      "results": [
+        {
+          "id": "user_image_8466974745204846",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_8466974745204846.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_3268239522724304",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_3268239522724304.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_52901075395037169",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_52901075395037169.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_38030",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_38030.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_89372",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_89372.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_860687297411272",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_860687297411272.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_86491373043342267",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_86491373043342267.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_92543",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_92543.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "user_image_31597",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_31597.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture"
+        },
+        {
+          "id": "interpreting_contact_from_ex",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg",
+          "page": "en/es/pt/InterpretationOfCommunication.html",
+          "status": "candidate",
+          "requested_capture": "20160927164304",
+          "capture_timestamp": "20160927164304",
+          "capture_url": "https://web.archive.org/web/20160927164304id_/http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg",
+          "content_type": "image/jpeg",
+          "source_sha256": "679db90a8e0c3469257233f1ac97c5b4be0ae55530c2e4d9ee84b7e88a2b6940",
+          "source_bytes": 72426,
+          "width": 1028,
+          "height": 699,
+          "candidate_sha256": "679db90a8e0c3469257233f1ac97c5b4be0ae55530c2e4d9ee84b7e88a2b6940"
+        },
+        {
+          "id": "es-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20180516031144",
+          "capture_timestamp": "20180516031144",
+          "capture_url": "https://web.archive.org/web/20180516031144id_/http://www.breakuprecoveryguide.com/Comments_es",
+          "content_type": "text/html",
+          "source_sha256": "75565d1ecfb554384e81f84a78358aea9aa236471f09cf20dc942edbaccc40cc",
+          "source_bytes": 24693,
+          "comment_count": 8,
+          "candidate_sha256": "097837329d92c8b31bdc50275293d792b0aef03673274ae2ae73dd31df08eda5"
+        },
+        {
+          "id": "es-comments-2",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=2",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160222233039",
+          "capture_timestamp": "20160222233039",
+          "capture_url": "https://web.archive.org/web/20160222233039id_/http://www.breakuprecoveryguide.com/Comments_es?page=2",
+          "content_type": "text/html",
+          "source_sha256": "4ffd2f14b56c2b2b38f6f383c866591f7b6305edfeb0e85e0c08c7fd0f91139a",
+          "source_bytes": 27581,
+          "comment_count": 8,
+          "candidate_sha256": "936e63d4221fbb73bb40f6d4a253b8555ebfe84652374427550f85a770f1eaca"
+        },
+        {
+          "id": "es-comments-3",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=3",
+          "page": "es/Comments.html",
+          "status": "retrieval_error",
+          "requested_capture": "20160223031927",
+          "reason": "<urlopen error timed out>"
+        },
+        {
+          "id": "es-comments-4",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=4",
+          "page": "es/Comments.html",
+          "status": "retrieval_error",
+          "requested_capture": "20160223032205",
+          "reason": "<urlopen error timed out>"
+        },
+        {
+          "id": "es-comments-5",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=5",
+          "page": "es/Comments.html",
+          "status": "retrieval_error",
+          "requested_capture": "20160223031958",
+          "reason": "<urlopen error timed out>"
+        },
+        {
+          "id": "es-comments-6",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=6",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-7",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=7",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-8",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=8",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-9",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=9",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-10",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=10",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-11",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=11",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-12",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=12",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-13",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=13",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-14",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=14",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-15",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=15",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-16",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=16",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-17",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=17",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-18",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=18",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-19",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=19",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-20",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=20",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-21",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=21",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-22",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=22",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-23",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=23",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-24",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=24",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-25",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=25",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-26",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=26",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-27",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=27",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-28",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=28",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-29",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=29",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-30",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=30",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-31",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=31",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "es-comments-32",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=32",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "en-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        },
+        {
+          "id": "pt-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_pt",
+          "status": "not_attempted",
+          "reason": "Three consecutive archive network failures; bounded retry on a later run"
+        }
+      ]
+    },
+    {
+      "run": 49213394646,
+      "artifact": 17056193693,
+      "summary": {
+        "candidate": 11,
+        "unavailable": 33
+      },
+      "results": [
+        {
+          "id": "user_image_8466974745204846",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_8466974745204846.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_3268239522724304",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_3268239522724304.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_52901075395037169",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_52901075395037169.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_38030",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_38030.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_89372",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_89372.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_860687297411272",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_860687297411272.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_86491373043342267",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_86491373043342267.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_92543",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_92543.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "user_image_31597",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/comment_images/user_image_31597.jpg",
+          "page": "pt/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "interpreting_contact_from_ex",
+          "kind": "image",
+          "original_url": "http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg",
+          "page": "en/es/pt/InterpretationOfCommunication.html",
+          "status": "candidate",
+          "requested_capture": "20160927164304",
+          "capture_timestamp": "20160927164304",
+          "capture_url": "https://web.archive.org/web/20160927164304id_/http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg",
+          "content_type": "image/jpeg",
+          "source_sha256": "679db90a8e0c3469257233f1ac97c5b4be0ae55530c2e4d9ee84b7e88a2b6940",
+          "source_bytes": 72426,
+          "width": 1028,
+          "height": 699,
+          "candidate_sha256": "679db90a8e0c3469257233f1ac97c5b4be0ae55530c2e4d9ee84b7e88a2b6940",
+          "integration_status": "integrated",
+          "repository_path": "images/interpreting_contact_from_ex.jpg"
+        },
+        {
+          "id": "es-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20180516031144",
+          "capture_timestamp": "20180516031144",
+          "capture_url": "https://web.archive.org/web/20180516031144id_/http://www.breakuprecoveryguide.com/Comments_es",
+          "content_type": "text/html",
+          "source_sha256": "75565d1ecfb554384e81f84a78358aea9aa236471f09cf20dc942edbaccc40cc",
+          "source_bytes": 24693,
+          "comment_count": 8,
+          "candidate_sha256": "097837329d92c8b31bdc50275293d792b0aef03673274ae2ae73dd31df08eda5",
+          "integration_status": "existing_snapshot_preserved"
+        },
+        {
+          "id": "es-comments-2",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=2",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160222233039",
+          "capture_timestamp": "20160222233039",
+          "capture_url": "https://web.archive.org/web/20160222233039id_/http://www.breakuprecoveryguide.com/Comments_es?page=2",
+          "content_type": "text/html",
+          "source_sha256": "4ffd2f14b56c2b2b38f6f383c866591f7b6305edfeb0e85e0c08c7fd0f91139a",
+          "source_bytes": 27581,
+          "comment_count": 8,
+          "candidate_sha256": "936e63d4221fbb73bb40f6d4a253b8555ebfe84652374427550f85a770f1eaca",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-3",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=3",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223031927",
+          "capture_timestamp": "20160223031927",
+          "capture_url": "https://web.archive.org/web/20160223031927id_/http://www.breakuprecoveryguide.com/Comments_es?page=3",
+          "content_type": "text/html",
+          "source_sha256": "0a5a9ba3716e0d3954245abd0edb32da8cb3128e2ef0c4860f803c8f6d8f7a87",
+          "source_bytes": 22631,
+          "comment_count": 8,
+          "candidate_sha256": "992186390da2ecc88a26798541789611e7f38fbc50948ef4c12004c29fa6ad4a",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-4",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=4",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223032205",
+          "capture_timestamp": "20160223032205",
+          "capture_url": "https://web.archive.org/web/20160223032205id_/http://www.breakuprecoveryguide.com/Comments_es?page=4",
+          "content_type": "text/html",
+          "source_sha256": "ae623365223075a69814775a41635d4f14561799c4cb3c2da7d36ba7ee55860e",
+          "source_bytes": 27008,
+          "comment_count": 8,
+          "candidate_sha256": "f67837c4e57fa3dab15e4f6f611b5aaaf3264407c904a8bb00e9c5d447f702f2",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-5",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=5",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223031958",
+          "capture_timestamp": "20160223031958",
+          "capture_url": "https://web.archive.org/web/20160223031958id_/http://www.breakuprecoveryguide.com/Comments_es?page=5",
+          "content_type": "text/html",
+          "source_sha256": "5d9cdafead5a09c840df2b55926ee2272e69052c1a425173cc1280455a78c24a",
+          "source_bytes": 30188,
+          "comment_count": 8,
+          "candidate_sha256": "0e11c611bab90c797bf3ba8dcfb232cbfef6768a72a0a61563cc9d8a80da2314",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-6",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=6",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223032014",
+          "capture_timestamp": "20160223032014",
+          "capture_url": "https://web.archive.org/web/20160223032014id_/http://www.breakuprecoveryguide.com/Comments_es?page=6",
+          "content_type": "text/html",
+          "source_sha256": "68154c7efa415db31cdb2da7c9c69cb29ee4e8b9dfac8e26730a6d79ccc8b08c",
+          "source_bytes": 20993,
+          "comment_count": 8,
+          "candidate_sha256": "175fea35d04d366a37c4a432e0b74f85bc8082d9ba6df7f3ad0b2ddbdc05c193",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-7",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=7",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223031906",
+          "capture_timestamp": "20160223031906",
+          "capture_url": "https://web.archive.org/web/20160223031906id_/http://www.breakuprecoveryguide.com/Comments_es?page=7",
+          "content_type": "text/html",
+          "source_sha256": "93dc347ca87c3293860e4219fa59ebb108c696bf66b302ff1057a2e7210dbf10",
+          "source_bytes": 23320,
+          "comment_count": 8,
+          "candidate_sha256": "99b1b2f6f43d02050bffa95c5ea41cd2ab1072448246e949c8ecd210a7297d03",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-8",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=8",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-9",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=9",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-10",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=10",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-11",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=11",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-12",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=12",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-13",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=13",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-14",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=14",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-15",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=15",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-16",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=16",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-17",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=17",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-18",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=18",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-19",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=19",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-20",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=20",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-21",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=21",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-22",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=22",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-23",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=23",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-24",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=24",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-25",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=25",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223031911",
+          "capture_timestamp": "20160223031911",
+          "capture_url": "https://web.archive.org/web/20160223031911id_/http://www.breakuprecoveryguide.com/Comments_es?page=25",
+          "content_type": "text/html",
+          "source_sha256": "dde07961db06ff51b91d1c56b31a8dc261a3c84a49b0800fee9155198c63e7b9",
+          "source_bytes": 17591,
+          "comment_count": 8,
+          "candidate_sha256": "560a96882c93fc8aae60fc5767b4943a3367cdb3a27a4835fd918ab5ac42cee3",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-26",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=26",
+          "page": "es/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20160223031922",
+          "capture_timestamp": "20160223031922",
+          "capture_url": "https://web.archive.org/web/20160223031922id_/http://www.breakuprecoveryguide.com/Comments_es?page=26",
+          "content_type": "text/html",
+          "source_sha256": "53834ab501c38a97ad4acd25db042c3725f308ff4c3d3fa0f88029769cb34210",
+          "source_bytes": 13994,
+          "comment_count": 5,
+          "candidate_sha256": "c8ac443a401e6999d05f33ba26dcd25abf3617256d0dc24b1bc0bff22d1d75b4",
+          "integration_status": "integrated_separately_as_2016_capture"
+        },
+        {
+          "id": "es-comments-27",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=27",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-28",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=28",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-29",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=29",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-30",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=30",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-31",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=31",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "es-comments-32",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_es?page=32",
+          "page": "es/Comments.html",
+          "status": "unavailable",
+          "reason": "Availability API returned no HTTP 200 capture",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "en-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments",
+          "page": "en/Comments.html",
+          "status": "unavailable",
+          "requested_capture": "20170502150324",
+          "capture_timestamp": "20170502150324",
+          "capture_url": "https://web.archive.org/web/20170502150324id_/http://www.breakuprecoveryguide.com/Comments",
+          "content_type": "text/html",
+          "source_sha256": "72de72271bfdbf375bca792c678a7623f18ad51545dd465ef70ab6fa98897160",
+          "source_bytes": 26296,
+          "reason": "No captured public comment container (possibly dynamic page)",
+          "integration_status": "not_recovered"
+        },
+        {
+          "id": "pt-comments-1",
+          "kind": "comments",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_pt",
+          "page": "pt/Comments.html",
+          "status": "candidate",
+          "requested_capture": "20180516025802",
+          "capture_timestamp": "20180516025802",
+          "capture_url": "https://web.archive.org/web/20180516025802id_/http://www.breakuprecoveryguide.com/Comments_pt",
+          "content_type": "text/html; charset=utf-8",
+          "source_sha256": "84b5a9263cfe97bfc4603fb47075ea5581594e43ed449be96543e414e7d307a7",
+          "source_bytes": 27147,
+          "comment_count": 14,
+          "candidate_sha256": "24e22089822dc13f15afdb4876e866bb7d70cd421ef1869a817fd5e3e1fec7b6",
+          "integration_status": "existing_snapshot_preserved"
+        }
+      ],
+      "attempt": 2
+    },
+    {
+      "run": 49926781198,
+      "artifact": 17058549358,
+      "results": [
+        {
+          "id": "en-1",
+          "requested_timestamp": "20131210044043",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments",
+          "status": "candidate",
+          "timestamp": "20131210044043",
+          "final_url": "https://web.archive.org/web/20131210044043id_/http://www.breakuprecoveryguide.com/Comments",
+          "source_sha256": "8d8b1f6176e0b77c1a1f635cbdcea227984ef4bd0525194977cee57c05ed5f99",
+          "label": "Comments",
+          "count": 32,
+          "candidate_sha256": "2c2489a8d31617aca1b788aa428ea43255be4a9c79ed47438d7173e1af6c2009",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-2",
+          "requested_timestamp": "20141031234639",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=2",
+          "status": "candidate",
+          "timestamp": "20141031234639",
+          "final_url": "https://web.archive.org/web/20141031234639id_/http://www.breakuprecoveryguide.com/Comments?page=2",
+          "source_sha256": "73f8fc4567f010885cbfb8a2956b513ffa1364453ce07fdb13c5671541f54020",
+          "label": "Comments (page 2 of 19)",
+          "count": 10,
+          "candidate_sha256": "4e8da1bef19ad5d504a743b63263fc8517465dbb2f7ad917e5adda850428d663",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-3",
+          "requested_timestamp": "20141031234805",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=3",
+          "status": "candidate",
+          "timestamp": "20141031234805",
+          "final_url": "https://web.archive.org/web/20141031234805id_/http://www.breakuprecoveryguide.com/Comments?page=3",
+          "source_sha256": "a130a91d3b56d5aefbd37e6fe887c98ef4726344cefc7970b4897b6f9ed8ce46",
+          "label": "Comments (page 3 of 19)",
+          "count": 10,
+          "candidate_sha256": "ee41f514e443221362ca90e48e5e231b80d4ff7757097754e027957d36fc3b87",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-4",
+          "requested_timestamp": "20141031234814",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=4",
+          "status": "candidate",
+          "timestamp": "20141031234814",
+          "final_url": "https://web.archive.org/web/20141031234814id_/http://www.breakuprecoveryguide.com/Comments?page=4",
+          "source_sha256": "3d550d2169c2f8eb0675a9fdc7b6c495cb901526c1cad6123d035086e2f6ab55",
+          "label": "Comments (page 4 of 19)",
+          "count": 10,
+          "candidate_sha256": "a6d9d4959bc4a08b80d3d227e70f5d199865d978f79a225cd784ef72e2508cdf",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-5",
+          "requested_timestamp": "20141031234820",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=5",
+          "status": "candidate",
+          "timestamp": "20141031234820",
+          "final_url": "https://web.archive.org/web/20141031234820id_/http://www.breakuprecoveryguide.com/Comments?page=5",
+          "source_sha256": "871c17b39443c9d666fa2bdb0f8b1eb39bb12a9534d7e057c7d002bc1e0ebe6d",
+          "label": "Comments (page 5 of 19)",
+          "count": 10,
+          "candidate_sha256": "93d63afb94b62bda69e9f4ec726cf3798d5f03f75f80b296727e64f2a0e010a7",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-6",
+          "requested_timestamp": "20141031234643",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=6",
+          "status": "candidate",
+          "timestamp": "20141031234643",
+          "final_url": "https://web.archive.org/web/20141031234643id_/http://www.breakuprecoveryguide.com/Comments?page=6",
+          "source_sha256": "9c661b7f52d829338d65ad4b4a94b780d96eaede1d6121ffdfd65dc522436e3e",
+          "label": "Comments (page 6 of 19)",
+          "count": 10,
+          "candidate_sha256": "101e0db59e032d047baa9268f0304ea52d534f9b9eabb02e0aa25c0f5c4d3b80",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-7",
+          "requested_timestamp": "20141031234649",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=7",
+          "status": "candidate",
+          "timestamp": "20141031234649",
+          "final_url": "https://web.archive.org/web/20141031234649id_/http://www.breakuprecoveryguide.com/Comments?page=7",
+          "source_sha256": "ba5594c2c64e46f925352a7467613bcb0a3d7b4e00c19fccb67ad1ed580bfe94",
+          "label": "Comments (page 7 of 19)",
+          "count": 10,
+          "candidate_sha256": "0ee2daee283fa4704c6e480749658327f7a322cd8b01cd7524d76e8187679dc4",
+          "integration_status": "integrated"
+        },
+        {
+          "id": "en-18",
+          "requested_timestamp": "20141031234749",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=18",
+          "status": "candidate",
+          "timestamp": "20141031234749",
+          "final_url": "https://web.archive.org/web/20141031234749id_/http://www.breakuprecoveryguide.com/Comments?page=18",
+          "source_sha256": "56cb3505872cf04435597d68e8ee52875114703254a82af60d04ac646dfc6ce3",
+          "label": "Comments (page 18 of 19)",
+          "count": 10,
+          "candidate_sha256": "235150451910321ef77c6fd446803950a0f2fbb93a2f4338f03652dae991c958",
+          "integration_status": "duplicate_omitted"
+        },
+        {
+          "id": "en-19",
+          "requested_timestamp": "20141031234753",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments?page=19",
+          "status": "candidate",
+          "timestamp": "20141031234753",
+          "final_url": "https://web.archive.org/web/20141031234753id_/http://www.breakuprecoveryguide.com/Comments?page=19",
+          "source_sha256": "f6f45ec702bee3b59142544d89d5df39ff1132aa9706a63bfba3f8a84ef2d514",
+          "label": "Comments (page 19 of 19)",
+          "count": 3,
+          "candidate_sha256": "7e0ceedae4f0265a7ff4d6a6d8918eb3fbdc01bfd184c02218bce36b9989c00c",
+          "integration_status": "duplicate_omitted"
+        },
+        {
+          "id": "pt-2014",
+          "requested_timestamp": "20140617061328",
+          "original_url": "http://www.breakuprecoveryguide.com/Comments_pt",
+          "status": "candidate",
+          "timestamp": "20140617061328",
+          "final_url": "https://web.archive.org/web/20140617061328id_/http://www.breakuprecoveryguide.com/Comments_pt",
+          "source_sha256": "c576afa9f077ad05ab38dc4d299484e21d958527436bb09a690a8a1a076f831e",
+          "label": "Comentários",
+          "count": 3,
+          "candidate_sha256": "e77dba2a24ff20ffea12c6576ac116e6822306386a281a3bbcff4d690393c614",
+          "integration_status": "existing_snapshot_preserved"
+        }
+      ]
+    }
+  ]
+}

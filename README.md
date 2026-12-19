@@ -67,6 +67,20 @@ Estou mantendo isso no ar simplesmente porque quero que a próxima pessoa passan
 
 ---
 
+## Archive status / Estado del archivo / Estado do acervo
+
+- 81 localized pages (English, Spanish and Portuguese), plus the language selector.
+- Original article text checked against the archived repository snapshot; recovered
+  comments retain their capture context. New Portuguese translations are labelled.
+- The original shared article illustration is restored. Nine Portuguese comment
+  images and other missing historical comment pages remain unavailable; placeholders
+  identify gaps rather than invent source material.
+
+[Historical recovery](docs/HISTORICAL_RECOVERY.md) ·
+[Restoration audit](docs/RESTORATION_AUDIT.md) ·
+[Maintenance and validation](docs/MAINTENANCE.md) ·
+[Resource inventory](docs/resource-inventory.json)
+
 *This project preserves the original content created by the author of breakuprecoveryguide.com. I do not own the text; I just fixed the code to keep it alive.*
 
 **Restoration by [@lucasvhol](https://github.com/lucasvhol)**
