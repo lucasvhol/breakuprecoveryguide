@@ -3,7 +3,7 @@
 The target inventory is grounded in original archived HTML at commit
 `27f51552985a527f99e66e59c048466f46e1fa25` and the existing restoration report.
 
-- Ten missing/invalid illustrations: nine Portuguese comment images and one shared article illustration.
+- The original inventory identified ten missing/invalid illustrations: nine Portuguese comment images and one shared article illustration. The shared illustration is now recovered; the nine comment images remain unavailable.
 - Spanish comments: the original page labels and pagination indicate 32 pages. Targets 2–32 are candidates, not confirmed captures. Page 1 is a control.
 - English and Portuguese comment pages: seek captured public comment HTML; the English capture currently contains a dynamic shell. The Portuguese route and missing-image paths are hypotheses to verify through the availability API, not claims that snapshots exist.
 - No private submissions, live backend, authentication or external original-domain requests are attempted.
@@ -11,7 +11,7 @@ The target inventory is grounded in original archived HTML at commit
 Run `python -m unittest discover -s tests -p 'test_recover_archive.py'` and then
 `python scripts/recover_archive.py --out /tmp/recovery-review` locally, or use the Historical recovery workflow.
 
-The workflow checks exact original resource identity, the final replay timestamp, MIME type, image decoding, response size and pagination labels. It saves candidate images and plain-text public comments with SHA-256 hashes in an artifact, not in the deployed site. A three-error circuit breaker limits requests when the archive service is inaccessible. Never execute original scripts or publish replay HTML. Inspect the artifact locally; review provenance, duplicate entries, public/private boundaries, personal identifying details, permissions and editorial integrity before integrating any candidate. Unavailable and unattempted targets stay explicitly recorded. Historical source text and current placeholders are not changed in this phase until verified material is available.
+The workflow checks exact original resource identity, the final replay timestamp, MIME type, image decoding, response size and pagination labels. It saves candidate images and plain-text public comments with SHA-256 hashes in an artifact, not in the deployed site. A three-error circuit breaker limits requests when the archive service is inaccessible. Never execute original scripts or publish replay HTML. Inspect the artifact locally; review provenance, duplicate entries, public/private boundaries, personal identifying details, permissions and editorial integrity before integrating any candidate. Unavailable and unattempted targets stay explicitly recorded. Historical source text and current placeholders are not changed until verified material is available.
 
 ## Integrated Spanish comments
 
@@ -50,3 +50,36 @@ Source provenance:
 - pt-2014: capture `20140617061328`, 3 entries, source SHA-256 `c576afa9f077ad05ab38dc4d299484e21d958527436bb09a690a8a1a076f831e`.
 
 The review artifact was produced by [investigation run 49926781198](https://github.com/lucasvhol/breakuprecoveryguide/actions/runs/49926781198). The indexed original URLs and capture timestamps are recorded in the run and its artifact; the source hashes above identify the retrieved HTML.
+
+## Shared illustration — recovered and verified
+
+The original JPEG is already integrated at `images/interpreting_contact_from_ex.jpg`
+and referenced by all three `InterpretationOfCommunication.html` pages. It was
+reverified on 19 December 2026 against **both** recovery artifacts from run
+`49213394646` (IDs `16718016253` and `17056193693`):
+
+- Original URL: `http://www.breakuprecoveryguide.com/images/interpreting_contact_from_ex.jpg`.
+- Capture: `20160927164304`; JPEG, 1028 × 699 pixels, 72,426 bytes.
+- SHA-256: `679db90a8e0c3469257233f1ac97c5b4be0ae55530c2e4d9ee84b7e88a2b6940`.
+- Git blob: `3fb123713579af3d81529508c9523eb5e32bc582`.
+
+The actual file was visually inspected and its bytes, provenance and references
+were checked against main at `3b7d178a024abec32c82cef8e4b48a6bfe8db445`.
+No duplicate import was made.
+
+## Remaining unavailable material
+
+Both recovery attempts returned no HTTP 200 capture for each of the nine
+Portuguese comment images. The first attempt encountered a service-error
+circuit breaker; the second checked all 44 targets. These are bounded
+negative results, not proof that a capture can never be found. The static
+neutral placeholders remain, and no new photos or inferred comments have
+been created. Spanish pages without a recoverable capture remain incomplete.
+The 2018 Spanish page 1 is kept as its own snapshot; the recovered 2016
+comments remain separately labelled.
+
+The [machine-readable recovery results](recovery-results.json) preserve both
+attempts, the later English/Portuguese investigation, capture timestamps,
+source and candidate hashes, statuses and integration decisions. They record
+metadata only; raw replay HTML, personal submissions and candidate payloads
+are not imported into the site.

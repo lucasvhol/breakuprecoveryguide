@@ -1,0 +1,1016 @@
+{
+  "schema_version": 1,
+  "archive_source_commit": "27f51552985a527f99e66e59c048466f46e1fa25",
+  "reviewed_commit": "3b7d178a024abec32c82cef8e4b48a6bfe8db445",
+  "normalization": "Unicode whitespace only; historical text preserved byte-for-byte after normalization. New notices are excluded from article prose; the obsolete English comment submission link is the sole intentional intro omission.",
+  "pages": {
+    "en/Activities.html": {
+      "source_verified_scopes": [
+        "article:Activities"
+      ],
+      "text_sha256": {
+        "article:Activities": "94d979c41aa9b8748a1e180648ed06fc8cb7a8aaa51e3e6708d67bdce3593ee1"
+      }
+    },
+    "en/BumpingIntoEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "c82aa1e4f680fa7983e073766c615bc94d4f8362ba25d61f0ce672d4a1f842f2"
+      }
+    },
+    "en/Closure.html": {
+      "source_verified_scopes": [
+        "article:Closure"
+      ],
+      "text_sha256": {
+        "article:Closure": "e8980e2f496d4ec30983060118d32f274f617adcc332be95afc139c07296c723"
+      }
+    },
+    "en/Comments.html": {
+      "source_verified_scopes": [
+        "introduction"
+      ],
+      "text_sha256": {
+        "introduction": "a136182a2322c862cbeeac7156fe61344fec80659769df211f1a525de943cfa0",
+        "comment:001": "c07c70599f79c18852f11e33bfd6c5861e8a4c2408193e2a1b005b492d0d6f51",
+        "comment:002": "ddc2586696dc01489e1454c24c701e89d73581254b4055709371edf5c9c49155",
+        "comment:003": "b75b3fbf7b1c3ae2558ed3920e778eaf628059b9c2a038b0b139dc38da30d56e",
+        "comment:004": "f1858323abf8d3af0d04621f7c53b8d2095ba270b2527e9922d432e46e08a833",
+        "comment:005": "114e80abe81d8b634d51ba0e6de63ec1d660e599773356aa3407533d4ca71f77",
+        "comment:006": "6e0c59b18f5696ec169642f8f1f935fe6dfbf311fc16e2d5139c8bd434aff24c",
+        "comment:007": "30808bf07414208e97bd150b89d734750203c9685833a8c5051a0033a3764ad8",
+        "comment:008": "9ff2dd1619d2077ed6b70820b0f1cc68a4b9ca47c68e7ca9cd8750fd35441ae6",
+        "comment:009": "d774ffc3fb7a4e8b7392fda17707e5b2db5f0842976e3f9c5716bf8bde03d54e",
+        "comment:010": "cf20947cd77d01ae81b11de9e88592827e0412a5f1fc44d9a6743d0e3abeea16",
+        "comment:011": "c2cada8e64c13d4c544f3dfda69294ea2209187aaf9673cb951af8d30ac3de53",
+        "comment:012": "0d1f6455196da16157757468e79b6d3dd36ffddc75d6737a037ec992113c3a0d",
+        "comment:013": "bf58862e09f335c3d47e8fdc3e8e7cbce76c038da54de09e55fd9258e9a74a2c",
+        "comment:014": "0a3521b8417685a385b10737777efeb4e7bced9147b8b4109312264cbb0ed060",
+        "comment:015": "36a38a5a2100dd8388a826be26e2c6800781f4fe62c27e2092be3cf71cc619c9",
+        "comment:016": "ab8d65c2d46e9dc2f6291369049ca160dcd70c0c146cce8a536cae26846a509f",
+        "comment:017": "ef46a16b65c4a26d914f9cf5983a2bc8d20fdab13b8fb064788a35f9d1671d4a",
+        "comment:018": "b28214d2ec56ab93551a2f8db3d2db54905bd89fdff04008b757fce86ba2e8ea",
+        "comment:019": "83ea242af44fa56766009683802a7a55f230dfc73520b140df8773c34ec2bdcc",
+        "comment:020": "585dc6cb7c606ad3a304dcc1c5f1ca815b7f1b6f1aef6e3d3dc35267a13fe3a2",
+        "comment:021": "8cce885153b7f131be17d329113d618a2efe0e09492e250802940f43d9805bc4",
+        "comment:022": "5ec4ac68430c0390d56489d2175c45418e6377277a5fbb415e88d106b714403a",
+        "comment:023": "d23c215c1deb8392c2b6fb585b0e2d7be35025556c715b03c1b6db1c3b0584f0",
+        "comment:024": "8d9aee3f60f795a731fadaa6a9aca095a5b4856d58ceee05b6f82ef8f03528e0",
+        "comment:025": "55d0d995860dbe2981244525ba38f645f5c097489a50edbf40f94780e4b2b821",
+        "comment:026": "cf9dfd5cb1ce143cafef0a7a83de65621658a4335ac77edc4de03a1d50d238c2",
+        "comment:027": "337f3ea12a1c9d3e2299d49d47058b7ddc24f753475206115114a166317912f7",
+        "comment:028": "9a27bd01fbdadd89ed4cfa06cbe63073a315c0d21afde5b27880592c32664a61",
+        "comment:029": "0635665ca90f594c27233749c397c8aa2bd40185fde26da05971ab73d5a867fd",
+        "comment:030": "17abceae59e60286152b78de03c99620a284d8622cfa282df3f5d1605826d77f",
+        "comment:031": "9e522e7920e81550874f542c82512a547e034c5517c26e98cb8d40f394522696",
+        "comment:032": "2f839d05d319d8cc2eccc83145014cfb3b485933c000914fd1e4a4ce2c457f4e",
+        "comment:033": "6107cbc7b4226f22e89f466a8784f6a3c5db94d57675d5055d055a37587252a5",
+        "comment:034": "7a5cbb3ac43c4e675dfaca4d0695710d7b26af3bb746d65309b6dbee5051e274",
+        "comment:035": "f13228e0ce19c12e875dc4efa08b347025478ef2d27ba8ddb4b5cf370c8cf6bb",
+        "comment:036": "f5993f174f6534bd51872a1b94505cc867f2c56c07fd98783bf0e7180e7e668f",
+        "comment:037": "31704a3f7e845a7336ca5d178d31541a350821419632eb3209e520dff3475727",
+        "comment:038": "5a3e8bf28e83871e98aff59a93e5fd543440dac8c24d8875c6857080cd9a9a6e",
+        "comment:039": "d63f071c3c0aba58c57a0c83247c34a8742b79eee39e678e8e960f6e1caae14a",
+        "comment:040": "299c6694d441dd3ec6dc9f7185c102300c32343bd9b81c8c0fabc7ae099681d2",
+        "comment:041": "4c6901828f757eafb7ca11a9047c7b00c5e2985c20d0c02bbbc0ef06cede9645",
+        "comment:042": "ec7781ac84b6a9c32a37814569b6aa689920f3122fe09e14b251e33d7f827653",
+        "comment:043": "b4a95ab4d026bd60c6b2dee79be263f552fc76aae8f40f4f37b10ecce0d7e17d",
+        "comment:044": "ccbd5bd3bbd5d6cb10d37f94bf4d6a14de2386ff0f4cdfaf4d954b6425eb9f31",
+        "comment:045": "e5f82198b206beca5b65ff6aa59e167ec1a331d922429809a12e7ad81dbbdbb5",
+        "comment:046": "46ab3c16e85847fb4fd5c85005f271fb8feeb042af797b8580133690ea5ae4c0",
+        "comment:047": "774663913f73c9d577d27195adc34c0b43a4dfdd47cde0740e4716a04a041a37",
+        "comment:048": "23d5c65522f5fb20bee8525a7029bad1d04a36e21d99a32200a30ba8b4c949d4",
+        "comment:049": "283acb613209abb0c169ab91eb0dab993f65cbb5d0a0b75a97a56b60226a4dec",
+        "comment:050": "764884305efd81a9c5ebe78860c4304a66ea5c6c4b61c6ac0ac98c1b0d7a24dc",
+        "comment:051": "806d776a5ade0eb4d9a5c2b870d65d504a2ac51e4d1f26d367119700a2fa6112",
+        "comment:052": "31309a2128e5747162c84e13d264ee1c4932e5548f9a3fc7b0a00cb83a913692",
+        "comment:053": "c4d37e3c8e3e0b8930c6198e9d452afbefc3754f426c02be8c06e7dca85f075e",
+        "comment:054": "d7a5d78c2e83c0ac6768457fea857bbe2c19335fa08045716d0afa27907cdada",
+        "comment:055": "591739ac39b391ad45da3473164406578d59fdb9e1e62895f7081e092d3e2713",
+        "comment:056": "701a1250c25515b0e88ec5a7beb96708ba69320a4c95f936764636b6aa9b34e8",
+        "comment:057": "8c6f9ff2cd8ddcda69402f1a6dc750f597a189130a48ec4a3640e3b9a5e9cefb",
+        "comment:058": "725d3221ada5c4839d19acd76004e6062cf41eefa830ef069fcca4df48a19c54",
+        "comment:059": "c6c8131dbc0f6f3d998273cdc51265d87ee6500a07dc6d80e7351d801b0444dc",
+        "comment:060": "060f9febfa85292540bc4fbc6bd7821e409756c7246b88cf5bdff9d2b46bb0da",
+        "comment:061": "a42ff0930fe70f4204e0f10a99af6c49ced465a1fd95ed587b957974dedd6ac9",
+        "comment:062": "f286c5c7556a7dc471cb3c42155fb06441c2cc10396ee14fd2505973b97595ba",
+        "comment:063": "c891b216f4d1393c887af00d9d0e281e86a7c42eb3d882281e162ea2cf7aa4ae",
+        "comment:064": "db7921d10e5c76af3c73f451050ebcd354931da3dab2686821643638caa068f8",
+        "comment:065": "dbf5b6b1dfc465ff25bb76880dd9209ce0f067167708e1038ea1e3196e0cb479",
+        "comment:066": "7a3528fcee6fc259a259e583f0a8cccddb7c33d07c617be8ffb611e41d066c4e",
+        "comment:067": "45f6520fcc744269a78d6190afe9e5efc437af15578a8feedf883bdfd2048236",
+        "comment:068": "f429716b11aaf55d4b7fdd6e0cd4a942c962757634783580bd1f65d8220bfbf5",
+        "comment:069": "a19a2004d69654e27daad46e13e3809af858cd02d9cef4d1f3f8e108f29bcbfa",
+        "comment:070": "80779c1d93ccf3ce9107253c14920e10d455e12d3173a474dd613f8c764e8173",
+        "comment:071": "903b2a1c0aa0dda724cea1a28fe5e65bceadaebe9690d14b5a39783e9f9d815f",
+        "comment:072": "c42cf1c748a5dda25d856de47381f9829a1243f67781ce2b05ed5691cf569463",
+        "comment:073": "066284601d31ebf747c892de78b5bde6d92a58a8b961e14eee8309d120643efd",
+        "comment:074": "696f7ab17b426c34c36930f069fb340a5fc8ddffd87b3a89f5211db91b9fc49c",
+        "comment:075": "f34fc259d482afecbaaf538db5754c99dc190d18bd0485ef798fd6b5c3f386c0",
+        "comment:076": "5d4fc5e32c64d1033433b45e1b3647521dd9d74643c1be261aac56be441c84fe",
+        "comment:077": "fc9f812937aa5c0dfdff76b4b5a39acaf3f84c425492f339d10bac6043e62e09",
+        "comment:078": "888794d60f686f7e91173284bb3274d7a27d9ce011765f26a8cc7da7560af233",
+        "comment:079": "7dd5d43bcd444de6e0d7617839fc26d65a46ab2166a7b93807ba43c5d5030ad5",
+        "comment:080": "751e006ddb3f571441750dd5185fd95c2726374cfc2bb89b58a04c9a3024d90f",
+        "comment:081": "360ba456b404177ce07614714d9adc713c0b693aa985f9880d29c1d48299b779",
+        "comment:082": "7395f8c97966e171794b64da936b5d680eff60103997c0604b671da1b46f1d01",
+        "comment:083": "a2e05a8bfadb1ee65db9ba5ec859c4b3791495e5b4d41b2264c0d7670f70f4ba",
+        "comment:084": "3116a30755309dcf70405ae99a9a376dd6f815254f1b3a5f6aaa347ba0c967ee",
+        "comment:085": "87bdb01daec480f2e65646f9adba8b86b9e145d261374b1465292457dc843423",
+        "comment:086": "fbefac142a5958c2cb341752d49432c1ea0acf0b615bd9f9eac1934acc97ff2c",
+        "comment:087": "0e0c5a0125ad74ec82fc33b4e0ee7d0d7d26b70a4ffc921249700306439ec6ed",
+        "comment:088": "1b084b55214d3b7fe9c5cabaf5f290ab7ba9fcd08c7f4f3ffda7b9016f979a4c",
+        "comment:089": "6af23cd18356352d4016f49f9d033c9097741281dc605de3babf815fabc84e22",
+        "comment:090": "27e5a19434973accd9530f5bf4f26a414ccb712958cb1ab2456c82239ad33e77",
+        "comment:091": "cec36d8868f745b01fb3ad02026229c9d862e703f7d230edb263fff1f8282e46",
+        "comment:092": "687c4db468d2feebb23345605cec301a304b04ae3198fe9244c3a69ff02baf75"
+      }
+    },
+    "en/DrugsAlcohol.html": {
+      "source_verified_scopes": [
+        "article:DrugsAlcohol"
+      ],
+      "text_sha256": {
+        "article:DrugsAlcohol": "905b56172d5daa50ecdfc67238d493ced010e9a68f22008ee670b502eb9f6c40"
+      }
+    },
+    "en/ExTheOnlyOne.html": {
+      "source_verified_scopes": [
+        "article:ExTheOnlyOne"
+      ],
+      "text_sha256": {
+        "article:ExTheOnlyOne": "3e79cdfdd2d5ab93289a99906f0cc75d5dfc9c465852695f06bfe3073feb9a95"
+      }
+    },
+    "en/ExWithNewPerson.html": {
+      "source_verified_scopes": [
+        "article:ExWithNewPerson"
+      ],
+      "text_sha256": {
+        "article:ExWithNewPerson": "8039d210aeed41613cfcf8ca736fcdf26d8d2b866d5700ae3595fbfe1bc29f79"
+      }
+    },
+    "en/GettingBackTogether.html": {
+      "source_verified_scopes": [
+        "article:GettingBackTogether"
+      ],
+      "text_sha256": {
+        "article:GettingBackTogether": "e7d5c09fb7e6bf3f67bf337ff4f6353df514a0a4ac9da0a6ac1479c9a35f4cde"
+      }
+    },
+    "en/Health.html": {
+      "source_verified_scopes": [
+        "article:Health"
+      ],
+      "text_sha256": {
+        "article:Health": "59122eaf0910d88c7c806187c61e020fda1caed22ea36b1b83f3d3b0364e246f"
+      }
+    },
+    "en/ImmediateAftermath.html": {
+      "source_verified_scopes": [
+        "article:ImmediateAftermath"
+      ],
+      "text_sha256": {
+        "article:ImmediateAftermath": "eb1659a1b0c54cd530da75e3cd5a9923031042ff61cd8db9d18cf489b27b83bf"
+      }
+    },
+    "en/InitiatingNoContact.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "054e8f9ca0d62a0a78116035b597afd0e1bdf30a92499e9efeb41737341c1bf5"
+      }
+    },
+    "en/InterpretationOfCommunication.html": {
+      "source_verified_scopes": [
+        "article:InterpretationOfCommunication"
+      ],
+      "text_sha256": {
+        "article:InterpretationOfCommunication": "2f0b7893a14b2325a4b1c88205ff49231b2b40ab7bd910d8c624726ee44ee6d7"
+      }
+    },
+    "en/Intro.html": {
+      "source_verified_scopes": [
+        "article:Intro"
+      ],
+      "text_sha256": {
+        "article:Intro": "f592cfa3cb7cb5424687dab39103a7979e511e635813a07fe9b3d1a317b69e91"
+      }
+    },
+    "en/Language.html": {
+      "source_verified_scopes": [
+        "article:Language"
+      ],
+      "text_sha256": {
+        "article:Language": "5955e564d01b86d0abf028033b67a02f5bdff37255599fb0a5c80c6cb4f52635"
+      }
+    },
+    "en/MentalWork.html": {
+      "source_verified_scopes": [
+        "article:MentalWork"
+      ],
+      "text_sha256": {
+        "article:MentalWork": "c5a96dba8f92c6f7a5de639e91b4e01bfc857f68b0b70727d24fad7c51c34330"
+      }
+    },
+    "en/NoContact.html": {
+      "source_verified_scopes": [
+        "article:NoContact"
+      ],
+      "text_sha256": {
+        "article:NoContact": "03e30f61ab5af5664233ebfe8743af498fb420f6b17b7bc3cf5b72b3076b4bf8"
+      }
+    },
+    "en/PaidGuides.html": {
+      "source_verified_scopes": [
+        "article:PaidGuides"
+      ],
+      "text_sha256": {
+        "article:PaidGuides": "db5737ed46458db225d766104adfb5e7f0fb1173fa0eccec609cf6be0a863154"
+      }
+    },
+    "en/PainOfRejectionIsReal.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "6d963236c449db4c8e9e5e62e2f370642939479076887f0c71e7f7ac2743e9ea"
+      }
+    },
+    "en/ReboundRelationships.html": {
+      "source_verified_scopes": [
+        "article:ReboundRelationships"
+      ],
+      "text_sha256": {
+        "article:ReboundRelationships": "08a8a7adf43b8541d6a1809bd3f31587797daa8377755d178c7896221fa00514"
+      }
+    },
+    "en/RemoveAllTraces.html": {
+      "source_verified_scopes": [
+        "article:RemoveAllTraces"
+      ],
+      "text_sha256": {
+        "article:RemoveAllTraces": "7ecee338600381047508433363964ba2e1b8d8e9bc32fd9bfbf25a93a6a7f1f8"
+      }
+    },
+    "en/Revenge.html": {
+      "source_verified_scopes": [
+        "article:Revenge"
+      ],
+      "text_sha256": {
+        "article:Revenge": "da775ffcab66e3af9425ce16e1e4d01ccda8b5332f531ab4ae749194c98dc6b9"
+      }
+    },
+    "en/SpecialOccasionsOfEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "71030e81da4de9a10b23384e327b4179c12be0a9690f75aa51ba88e1c4bc4932"
+      }
+    },
+    "en/Support.html": {
+      "source_verified_scopes": [
+        "article:Support"
+      ],
+      "text_sha256": {
+        "article:Support": "3f3549ecb69f4dbcd371f22e5ef6da84bdf094971fa74f0a2c6fd9a582c63f36"
+      }
+    },
+    "en/TimeToRecover.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "d45ce5488f70847230e566e1712ed732e849f334fa3e926a286f28f933756b47"
+      }
+    },
+    "en/Topics.html": {
+      "source_verified_scopes": [
+        "card:Intro",
+        "card:Pain_Is_Real",
+        "card:Time_To_Recover_From_Breakup",
+        "card:No_Contact",
+        "card:Initiating_No_Contact",
+        "card:Closure",
+        "card:RemoveAllTraces",
+        "card:InterpretationOfCommunication",
+        "card:BumpingIntoEx",
+        "card:SpecialOccasionsOfEx",
+        "card:ExWithNewPerson",
+        "card:GettingBackTogether",
+        "card:Support",
+        "card:MentalWork",
+        "card:ExTheOnlyOne",
+        "card:Revenge",
+        "card:DrugsAlcohol",
+        "card:Health",
+        "card:Activities",
+        "card:ReboundRelationships",
+        "card:Language",
+        "card:PaidGuides",
+        "card:YouAreNotAlone",
+        "card:CommentsContact",
+        "title"
+      ],
+      "text_sha256": {
+        "card:Intro": "3c6377340e26ef72d7474981b88ad25e8dd80264513c2d9b2dc09bcc1c3f4e92",
+        "card:Pain_Is_Real": "e513ff1e26498bd6686faa5927c255a385f652bf4edabf79f6ccd61ee02b6016",
+        "card:Time_To_Recover_From_Breakup": "55958fb37dcc3a9e8e39f387c7b82cb3b43b47367fe1843a78d6aa8f10140efa",
+        "card:No_Contact": "ba2bc82f322e4a29aa8d126eb7b8c54493269719b85942c2bf9fe6e595c2170b",
+        "card:Initiating_No_Contact": "f627d018417ba261a40fc25f871ba4b13e8009c465c85697761348aa0bb05ee9",
+        "card:Closure": "330004ef4090885665b4d2c814d72f86722971d0070580398d84dfbd47ad7746",
+        "card:RemoveAllTraces": "e0d0efd1fb172ada6b1cb7f71789e938c06b690b29de1db6749be011433d8731",
+        "card:InterpretationOfCommunication": "2255744509f32b096686db065e648481311a843af06aa1207a234a452e4ecdd2",
+        "card:BumpingIntoEx": "aef2ece930e213833f2a4d54d3b03bf9f4f0f811e6640345db90e89230ad0fef",
+        "card:SpecialOccasionsOfEx": "d1dc1f741ef0c47a95cce5909438d8120c1cf14a684265ba2094332086508fe5",
+        "card:ExWithNewPerson": "7f6fadbcca277b0a9c13bf8007bfad5f735e6bb2b6c2534ca0e6b728d7cf0f1c",
+        "card:GettingBackTogether": "84e0ce2579d714826dd448767fd4ec8c528877da178eb80a362cfa29992e8c0d",
+        "card:Support": "4fc2d97943e88c478f9ee9fc2105982f2b4df17df5aeb6a22dd5d1d6d7cca6f5",
+        "card:MentalWork": "68fc6fc1c248bf717a33964cf38003ff221af0df0f053b46ad806d06429b761e",
+        "card:ExTheOnlyOne": "8cabdce466da8bcace31e24f93d29338a7a9fe7d231c51bbba6f11979c1ef7dd",
+        "card:Revenge": "f9b7babf855965a87ee13e81ebed061999c1d60596984f658b86783798b40697",
+        "card:DrugsAlcohol": "7ff9615b1e295931d978b38d0d16d6be8a44326c472322046092096e33033236",
+        "card:Health": "fa573a75f99a0ddc17fd3c35e4cfb27ea621d3cd2b99e0f2a87c09008c636326",
+        "card:Activities": "4a12b6f0d42c9c21ef36248fa00973a9801d16384bc1726dc8bf4a57b4ce706a",
+        "card:ReboundRelationships": "f9b9497ef734e8b1bf7c5f3db24ede1671dc2dc393e3d389c5d397ccd218f59a",
+        "card:Language": "5a4233400ce86b22002f070601c8bc81e9427e0bdc4b161afb24bab0d37560d8",
+        "card:PaidGuides": "0883ee4f03048e68991f66c98cf2aa1280d50b1a0cac085b1c25de3d1f1c46b7",
+        "card:YouAreNotAlone": "ee17617443347db75e7e97e9309f2ad346c3f4e1a3af6370788e0e4867db71c9",
+        "card:CommentsContact": "c932c2fcf5046d9bc91e2273798bdadb0cc45a13e4f0f9674a13b241ff1a88d1",
+        "title": "e22820fcf5cd90e3fdd99a7569e0ee2f30eb7ebadfb2fe4d159b30c166ff81b7"
+      }
+    },
+    "en/YouAreNotAlone.html": {
+      "source_verified_scopes": [
+        "article:notAlone",
+        "article:notAloneAbout"
+      ],
+      "text_sha256": {
+        "article:notAlone": "3e96aa975ff643d02d65ec2663c14a8d7149b3afff4246a2e2ba68edf9f89aa1",
+        "article:srTW": "5593a95061b734784b9038b728bebc8b81f2f1929e70302a807e5019cc1ace63",
+        "article:notAloneAbout": "6de29f377627929b1c40303a2546014683b0c7804dcf2754c99520b09ba81828"
+      }
+    },
+    "en/index.html": {
+      "source_verified_scopes": [
+        "card:Aftermath",
+        "card:Full_BreakupRecovery_Guide"
+      ],
+      "text_sha256": {
+        "card:Aftermath": "0feb8b89f4747ee6ebf60bf79580b8ca9de7366e9995d9eeb5f6027682d2aa2e",
+        "card:Full_BreakupRecovery_Guide": "4924dc428e524770dd3791faa608781bb490befa861d4a991eeb8bf121933ec3"
+      }
+    },
+    "es/Activities.html": {
+      "source_verified_scopes": [
+        "article:Activities"
+      ],
+      "text_sha256": {
+        "article:Activities": "d5f8c8a8f66ef0641af5f3a182a9cc10add2a73a7e8c1c576db57e65fa9c17df"
+      }
+    },
+    "es/BumpingIntoEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "f232402d208c0e75ecd2a4c359e54652087683ef3522d7b4948f31f823376e5e"
+      }
+    },
+    "es/Closure.html": {
+      "source_verified_scopes": [
+        "article:Closure"
+      ],
+      "text_sha256": {
+        "article:Closure": "98bf8eb7e64948b55151718db7fc90dc0df98eb14ce72a4c0688836bae9f168a"
+      }
+    },
+    "es/Comments.html": {
+      "source_verified_scopes": [
+        "introduction",
+        "comment:001",
+        "comment:002",
+        "comment:003",
+        "comment:004",
+        "comment:005",
+        "comment:006",
+        "comment:007",
+        "comment:008"
+      ],
+      "text_sha256": {
+        "introduction": "9a2829fe92b5dd6c4b87c6458a4fe22f9b9aa007cfe2a1f4771d2b9ca9a356b1",
+        "comment:001": "0bc833b311f935588cae52ebcb65333b8ec1e888e0ae3ba98303218ed371223a",
+        "comment:002": "fb7ad65e9b5409f8de16f7e813fec22e6810092db6641a4f448cf52b83186d21",
+        "comment:003": "f0f5392800e62c527a1e07482f5578f6c59fd6079247f1ba4f62a1ee4549832c",
+        "comment:004": "bb7c392b39b9574a9b4a06bf0d9ab8b2e07fd3fabb55f5d2b5863c2c3372e99b",
+        "comment:005": "09857ec04d8184f660b0e8abb99a1e8c208f5647bb2d52917013de038e369075",
+        "comment:006": "eed282a7ec8aa3f2d8547d8252b0459c99ad240bc68f2ca9d4cd8a3c7322f2a8",
+        "comment:007": "f1d462e0c7a18a276131d527e018abf9ff5cc40e8b7a730ba88e0cdfd67d474a",
+        "comment:008": "8ba1e97f7acc701a005b3559f363bf4db0e3c80f1e5d9d39836b0c47473516fc",
+        "comment:009": "855ab77f7125018556316925d26605a3d0107f649f2735d244cf9cf9053d06ca",
+        "comment:010": "3039125d43e94fb388a6247436982b107c5ea5abd7c7c46a9e0d7b5a9445637e",
+        "comment:011": "2afc699c3a769b9b063dfbb4bf2275e620399c3ba93d187fbd36f142c843ffcd",
+        "comment:012": "0ab0c08464f74acaef9231a4054a003a935b720be050cbee60991cc76f0b80b2",
+        "comment:013": "2e00fdbaeb67e10a3dadff44655aa9fb1b78f05d236b7703da3abe61c73eb9c4",
+        "comment:014": "7a55e628f837b0343ec6905cb26cc102d4d4413a42e553ae764492917ff44709",
+        "comment:015": "47888c53ef76267889495d8039d6ccb7fc62f4a8bb21d6de36bfaf8704c522c3",
+        "comment:016": "3090c98375adb0152b2504deff11e24bf3be498e650eea194ed8b21bf51d6380",
+        "comment:017": "9074ff06fffcbc15b114cfa847ac213ff0562a00de369ca2905e6ff733d2a3a5",
+        "comment:018": "3ed917e4270449d77e640560834945920835d8f3b56b08990f3b05c42d67f2a4",
+        "comment:019": "6f325e71e008a41eb714a69641aacc00f157ef357be24cf8d011e3c592655337",
+        "comment:020": "fb3288a24ee3fe780ec315d861d031ebef26277f28e022014332b8f37723336d",
+        "comment:021": "945bbb5aa90c400302e203cbe8a34a0bb6bdaafb95b4a55104d71d8b28d3538b",
+        "comment:022": "efcd9a0fd67a3c4f10aea4a962c2da39ab0eef0e09df84a663eb72774dcf3e1d",
+        "comment:023": "5a8f290fa99327033de3ebae9d04b4fc170f1729513b8b862b61ade48efb9cac",
+        "comment:024": "22ff2ea203334f79db3e7172b291243239d9d22f068ff48015bfa0e71078c20a",
+        "comment:025": "d7bedc2d75633ff706758fbf4d267e20c2d23c1381f6e83bad362fd334d66755",
+        "comment:026": "7002a1dc0296034d52834965a8f974269d9bd4c3c8b87d720d70a1f1753c35b8",
+        "comment:027": "9a3a3bc0b843c964299380207d94193ead2c9d69caa6b8ba6647560b0f157027",
+        "comment:028": "a21eab486b7fd3c65bd2ad452c974f629941f32f608a603b0204d9749b9066df",
+        "comment:029": "40b9b504ae655ef9cf12155f6ebd17fa9991ecf99e60172a76cfd8874a72ddd3",
+        "comment:030": "6361b5157868451cbbe00b2963e542f34d6e1fa2b2155bd3498698c0d4097355",
+        "comment:031": "eed58835dcf172d4c0984d96b2be327b9cd9eb2ada168958934b4983f4544252",
+        "comment:032": "1da38503ca7d2e4e90483a6b3e2c750476e2af88f89dacf53e147d6ce0051289",
+        "comment:033": "79443837f9d1cac03af25e3734ac148ee71997543c090e42b784b303e6bd2555",
+        "comment:034": "92bef455d894bc21b647a0573d2227e268fef5b9910da96e68615876cde9320a",
+        "comment:035": "53d2de351bcd420481a13dbbc49b3311b32c38ae3e972f4b84111c7a0244c6f0",
+        "comment:036": "8a672278eef85da3c898dbca119a0fe7520b6948c4fb404d0e19558b55ad03fb",
+        "comment:037": "272c78dfc8bee2fbe190f598fb2f4c8e1640b9c3ba0ee3383d2ef95ef8eee178",
+        "comment:038": "77b8fa20c326df36d368c42c33392cec1326b51bee63b6aa534b34d7fc39925e",
+        "comment:039": "7bd83d2f2e06c75ad476593cdf37889da919506398b7006a49a151b45c3b58b7",
+        "comment:040": "12d5691347ef0a69bf25bb246175c2275644461f87ba78911be8357ddbf34afa",
+        "comment:041": "f2d98520acef1661491002cb9687cb92bf6fc114c630221815e73281ae54e62f",
+        "comment:042": "89d52611f26ae2a6dfd250dc2ed18f6f221f3addb959cf35dc4e108566072384",
+        "comment:043": "d1d781e022bee5e2aa8faec9799555e0c4cd6d568a3f7713f8e7c2db1de6eba2",
+        "comment:044": "e37f498404969b3000fc1b4ae73d50128ef8265b5d8d5541063e9672fb156192",
+        "comment:045": "4c2eff789e413564f55dc93d5909ac6e7964de84e60081ed663cd6d0118d2838",
+        "comment:046": "f4570dac75d6ce7d70986f476c414b466d2690006ee83b008135637cda5b907d",
+        "comment:047": "e8b1fe893fac21b1f74a11a5a643797304061f00a045a431fa532334e0dc244d",
+        "comment:048": "ce58d27d273fc894804f7bb42a37e1c929a5e9870a17e83d7b37297578c847f4",
+        "comment:049": "af1c0f0b510ad3d54f30df4127406384bd2c83d226afea523e2655bf952cdbef",
+        "comment:050": "b00574d9183cc0943bd03b5e56e66e0cb4176427724ab58498667b7942864c51",
+        "comment:051": "c442c297e25a12b53bdc7a45d2bdf7234915405b640dd9139dc05106d222bbb2",
+        "comment:052": "8885b45df6f841d3236e8ff94ec0cc7ed3a68a4a3e35c4fa87780aff53c8fb93",
+        "comment:053": "186524c6f64afda94407124986fb3e75bb927a9bef477aee39059071851c704a",
+        "comment:054": "ca4e0c4aa917ec0c31867c5d5b0235ddfdac9550b9bbaf7db13d8d64a7955403",
+        "comment:055": "4d36088b39f5b4f2279ea749908141e91b60b6a79cfa132a59ddc53ffb3365db",
+        "comment:056": "3390f64ede2c35ee9d97c67082ebd5aaf28b9b444d0ac27c3adae186abd0ec14",
+        "comment:057": "76f6fb49955a7dfb63bba910ffe09dc1638cd44b968044b2b250100168f04007",
+        "comment:058": "087100482ee44f2f28f015b41a39b2b9dbc9d4b54892c3e1b26a30286af39625",
+        "comment:059": "458e6b9c5fa66cc9164bde899a62dcca7db51fdaff1371e9fe5d58497a4552c4",
+        "comment:060": "a198321e58a71d8f9ecf855483528eb12a54af9ae218c763d1a22a5b3f3d71f4",
+        "comment:061": "b14cfbfe32e4e3f51de8e9733fc405e5918bef931d4c1cf59af3e6d44e0ad7e4",
+        "comment:062": "bc53d4d8dc0c70983f6e32af32d23669e1657b499a4ccb9015155ab046af0fc7",
+        "comment:063": "8526f14168e5d98332d93dd4e8d504e2a4657dd19a167866a3033f1dbf038927",
+        "comment:064": "3f03a3329e41aabd55c4cafa9f466646586127c6819daae87be6d019fc98a311",
+        "comment:065": "e135adf0f643ae2addd2a45d7651a09a8ca86a93cad736079231355fdcea70ae",
+        "comment:066": "a856fc7cebf8a0cc951c44fe0f662f8f83009dc7a5856a66de050a74de6c6fe6",
+        "comment:067": "980573c2b013732d246fe339386884868e1ec4ecc2c761e862add1ca9239e82b",
+        "comment:068": "129f7a6e0ed001d582614055e1476294add4a5ec09929b68298706d465d178f4",
+        "comment:069": "de1aa0078b5d2db17683e450c1da34ce8fc36b99e1c7f019b8020ac824fd44b9"
+      }
+    },
+    "es/DrugsAlcohol.html": {
+      "source_verified_scopes": [
+        "article:DrugsAlcohol"
+      ],
+      "text_sha256": {
+        "article:DrugsAlcohol": "8430714c6ceb1ae1b1294645dc1c341994b77b899eb2b3e25e31ee41f2a11fd3"
+      }
+    },
+    "es/ExTheOnlyOne.html": {
+      "source_verified_scopes": [
+        "article:ExTheOnlyOne"
+      ],
+      "text_sha256": {
+        "article:ExTheOnlyOne": "be3b1012f763cb099413dbbefd60c48e0306805e4aef950d8aaa63f563e372ef"
+      }
+    },
+    "es/ExWithNewPerson.html": {
+      "source_verified_scopes": [
+        "article:ExWithNewPerson"
+      ],
+      "text_sha256": {
+        "article:ExWithNewPerson": "2d39a7624575fd1ad26b1589941fe26b55dcdb744a70fcdfeaaf900ed3b4cd92"
+      }
+    },
+    "es/GettingBackTogether.html": {
+      "source_verified_scopes": [
+        "article:GettingBackTogether"
+      ],
+      "text_sha256": {
+        "article:GettingBackTogether": "6faf1adfb58a6d163333496c421979593879115bb78ad6fe901140cb84df82df"
+      }
+    },
+    "es/Health.html": {
+      "source_verified_scopes": [
+        "article:Health"
+      ],
+      "text_sha256": {
+        "article:Health": "92cf5d2c8fb7d844d27c1011e9ec11e3a0adaa7bc7ae9b852105567a30de7cd6"
+      }
+    },
+    "es/ImmediateAftermath.html": {
+      "source_verified_scopes": [
+        "article:ImmediateAftermath"
+      ],
+      "text_sha256": {
+        "article:ImmediateAftermath": "92ff80023b5819ec161c86e9dd5aa50c8eaf972c5c93d0c02bfeabd14841ee93"
+      }
+    },
+    "es/InitiatingNoContact.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "f24b18eba4baf6cb41cf8b3f4a23aa1321a041ada32299cb6eaaf92aea0d1662"
+      }
+    },
+    "es/InterpretationOfCommunication.html": {
+      "source_verified_scopes": [
+        "article:InterpretationOfCommunication"
+      ],
+      "text_sha256": {
+        "article:InterpretationOfCommunication": "b52147e42e2a53fcef63e983fa41fd0fb7f2e1c99d76463b7ba05128fd24176d"
+      }
+    },
+    "es/Intro.html": {
+      "source_verified_scopes": [
+        "article:Intro"
+      ],
+      "text_sha256": {
+        "article:Intro": "545900af113dea24e23befcbf09b811279837a8d0382849ee03b8bd41a590f74"
+      }
+    },
+    "es/Language.html": {
+      "source_verified_scopes": [
+        "article:Language"
+      ],
+      "text_sha256": {
+        "article:Language": "592460067a8530871e13d3472e034d07ae580dd8711dbfcc140ec7b638004600"
+      }
+    },
+    "es/MentalWork.html": {
+      "source_verified_scopes": [
+        "article:MentalWork"
+      ],
+      "text_sha256": {
+        "article:MentalWork": "b6924cad574620e391def9c8d25d2e63bfe511ab4f58dfe46128a73abf010663"
+      }
+    },
+    "es/NoContact.html": {
+      "source_verified_scopes": [
+        "article:NoContact"
+      ],
+      "text_sha256": {
+        "article:NoContact": "0723661edcc186fe2be088a0359a5635b129ab381ad818ce8fe5ca0426ca3bf3"
+      }
+    },
+    "es/PaidGuides.html": {
+      "source_verified_scopes": [
+        "article:PaidGuides"
+      ],
+      "text_sha256": {
+        "article:PaidGuides": "43f415cee4f9fd950842ef6edc1fb7580d6e077ab60b2acdb4bbc512b67124db"
+      }
+    },
+    "es/PainOfRejectionIsReal.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "57bf10a5ac934c8750227b1a48601b17dccd36e7bfd6b60f55acc1ea7790f97b"
+      }
+    },
+    "es/ReboundRelationships.html": {
+      "source_verified_scopes": [
+        "article:ReboundRelationships"
+      ],
+      "text_sha256": {
+        "article:ReboundRelationships": "967b5e28bc170a2041954a28701ff2183e2e059ab87c335f02ac62718ec37640"
+      }
+    },
+    "es/RemoveAllTraces.html": {
+      "source_verified_scopes": [
+        "article:RemoveAllTraces"
+      ],
+      "text_sha256": {
+        "article:RemoveAllTraces": "287874419801dced94b313f2b04f210a44790bd784df9b8f0958aa0748a94595"
+      }
+    },
+    "es/Revenge.html": {
+      "source_verified_scopes": [
+        "article:Revenge"
+      ],
+      "text_sha256": {
+        "article:Revenge": "754dae4c778c8559ba1a2db8503b46bc395fa7f7b76eee1fd6dcf0f90c2f3860"
+      }
+    },
+    "es/SpecialOccasionsOfEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "9025aedc03e23a68743062f5a96c5e917c66176e554a0edf34415108e43cdb1d"
+      }
+    },
+    "es/Support.html": {
+      "source_verified_scopes": [
+        "article:Support"
+      ],
+      "text_sha256": {
+        "article:Support": "eef4f1736729b7cb12bac25d6f72c2619c9627e28b7a4681eb2155db53688c4c"
+      }
+    },
+    "es/TimeToRecover.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "505b6414857369f4c80156e7ad5ff4eac2edfdd548045e75532d3ebb27e6fe7b"
+      }
+    },
+    "es/Topics.html": {
+      "source_verified_scopes": [
+        "card:Intro",
+        "card:Pain_Is_Real",
+        "card:Time_To_Recover_From_Breakup",
+        "card:No_Contact",
+        "card:Initiating_No_Contact",
+        "card:Closure",
+        "card:RemoveAllTraces",
+        "card:InterpretationOfCommunication",
+        "card:BumpingIntoEx",
+        "card:SpecialOccasionsOfEx",
+        "card:ExWithNewPerson",
+        "card:GettingBackTogether",
+        "card:Support",
+        "card:MentalWork",
+        "card:ExTheOnlyOne",
+        "card:Revenge",
+        "card:DrugsAlcohol",
+        "card:Health",
+        "card:Activities",
+        "card:ReboundRelationships",
+        "card:Language",
+        "card:PaidGuides",
+        "card:YouAreNotAlone",
+        "card:CommentsContact",
+        "title"
+      ],
+      "text_sha256": {
+        "card:Intro": "d7058df42a1ac045353b7b5d9d7edf95577999fc10ac3d638bb621555cbb5890",
+        "card:Pain_Is_Real": "3355881be2681ae25daa38fe8c9e296645e40f0aed64822e64df798a5ff13e48",
+        "card:Time_To_Recover_From_Breakup": "68305c0a13e8265fe10937d510a4e7de56a0a408450afb9f0fdcbb9f99d8d216",
+        "card:No_Contact": "e18d9a390cb4bdd2203aff46bf0249396a6a638b10b0727a8222372ac9dc8ff7",
+        "card:Initiating_No_Contact": "5a607ef1ae23bbb1a67d34d70f61200d355d695fe9ab2fd83710470ce04cfa3b",
+        "card:Closure": "9ee8c7d58ad31d46ec04f6b109b36e0ec5179f8c5423edb9bc85d6243bfa75c7",
+        "card:RemoveAllTraces": "53357e8caab86b4c26c19b1edc0612cb3f044dc5ae6f51adc21b35cdef43e5ee",
+        "card:InterpretationOfCommunication": "c82c153ab1b07521bf99ccce287c9d008bfde6446d56d39e8908f3374859c95e",
+        "card:BumpingIntoEx": "6ba064c3d4cf8e076d8ba6bebe9f735a9e07bbf9d0a34b10550c28f00ced642f",
+        "card:SpecialOccasionsOfEx": "277d04b636225457fdca51836e737ddf3e0f954697cb9051c6e6d308a34a6aee",
+        "card:ExWithNewPerson": "c6d7ab0f3f94a2037024a164033d2980c98612f5aed73aef76822e83121d1249",
+        "card:GettingBackTogether": "ab28385e10c6432bf636f3d50f8670abaf8e504f93fbbafaa3d539973261ae65",
+        "card:Support": "95007a751a9627988ac3fea7e1dd430f892b37e7e0e4181780290d7c54486463",
+        "card:MentalWork": "ab5b9dac68430176e633fdb90bb29080e85bcda46bf6819e2d127b379dad4d73",
+        "card:ExTheOnlyOne": "5ee22af4d0de5650e2153b01170856a0e1d12f95656a1bd8e1838ec73e2fcf16",
+        "card:Revenge": "60eb243456a654a5084c4c3d530bed9f9cd24dbfc2d6946a7bd2572317dd0b92",
+        "card:DrugsAlcohol": "72348f560b6aa47c23b2a1cd0a5d697e574f9ae9dd8277a48c9b504cfd569fc5",
+        "card:Health": "c8e8b1d93f5a4343636dbfecdd1a5a7cf6c46b8b73a6be4ffb698c165a3403b4",
+        "card:Activities": "adfe20598f4511b9fb8964aa577c0f25536c4ca209d27433c27e5d17158a56e4",
+        "card:ReboundRelationships": "c59483bd9db79f673431030dfe6abab549046b1fccf737a9fa0158929f5dc2d4",
+        "card:Language": "b138b8f8c92ba8ace8610f4100164fb6b9fcc2bbea5efe0d07b857078dfb2967",
+        "card:PaidGuides": "f59749d347862fe265f98404d40730261ce4f7b00ccdb93e6ba96ff46c57d982",
+        "card:YouAreNotAlone": "756b6d7635e5517119bec8027de80029092067550c1f460fd86c56599d5b364c",
+        "card:CommentsContact": "3c3e07e98e16932e08c376eb4b5d700a83ad663e05cb443443d42d7ec698955a",
+        "title": "10acddb3f88f1358e89e3de14a0dcf37b229e7d8602df6bd636fec8df7374ff3"
+      }
+    },
+    "es/YouAreNotAlone.html": {
+      "source_verified_scopes": [
+        "article:notAlone",
+        "article:notAloneAbout"
+      ],
+      "text_sha256": {
+        "article:notAlone": "3c93b66b08850bdb587d60d6c7c760e654358f3159a763acfa18418ba63b6187",
+        "article:srTW": "edbd0beddfee337d691fd75fc05fc55b006a047da1597eebd38483e6f97cbf5e",
+        "article:notAloneAbout": "4b03a6c00dc24906611896ecb1c547316ca935e33ef38452d8dbf6f97945e019"
+      }
+    },
+    "es/index.html": {
+      "source_verified_scopes": [
+        "card:Aftermath",
+        "card:Full_BreakupRecovery_Guide"
+      ],
+      "text_sha256": {
+        "card:Aftermath": "f3715d5b393b1694880a7040f1c779e03ca29e02be76fb46a612f08bb3ce8113",
+        "card:Full_BreakupRecovery_Guide": "9a00c98eedc833267d22bdfdbdc0d90a098586241515d96d5cb8e17423e780bb"
+      }
+    },
+    "pt/Activities.html": {
+      "source_verified_scopes": [
+        "article:Activities"
+      ],
+      "text_sha256": {
+        "article:Activities": "d41630975b148d78655cbe8875ce7798d94c4acd3eb56296310d71042a51c48d"
+      }
+    },
+    "pt/BumpingIntoEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "96c81a37df98b554f968f120aaf569043bc1ca0f3ae0e00a9c7d31095b49a2f0"
+      }
+    },
+    "pt/Closure.html": {
+      "source_verified_scopes": [
+        "article:Closure"
+      ],
+      "text_sha256": {
+        "article:Closure": "999eef8c95d33b1aa0ffb32f9346bf7f70f4a001b567d4b145383177a9ddd7f6"
+      }
+    },
+    "pt/Comments.html": {
+      "source_verified_scopes": [
+        "introduction",
+        "comment:001",
+        "comment:002",
+        "comment:003",
+        "comment:004",
+        "comment:005",
+        "comment:006",
+        "comment:007",
+        "comment:008",
+        "comment:009",
+        "comment:010",
+        "comment:011",
+        "comment:012",
+        "comment:013",
+        "comment:014"
+      ],
+      "text_sha256": {
+        "introduction": "238b2a80e6d45812700ea1a99c86225647988bcbd4c92eb1998095667b0631fc",
+        "comment:001": "458c31efc04bff1d5f874a63d868872f8c46c2b3f3394eb656a6467f12a461a9",
+        "comment:002": "d96712779054220e640b315f3f7c08ec8649802277d66099dd26e955b30255d3",
+        "comment:003": "c676a5c7641e725612e97283be170f6a3a55419417007086ec946cea0be66878",
+        "comment:004": "68af60ab2dcc19ff1f9ad9098d8744ddab95d66c2a71a36a03da085f6050b9aa",
+        "comment:005": "3dbdbc7933f6d605d7fb26d01346e1d93e1f4630e9fdd3e4fdec6c64026967af",
+        "comment:006": "398e170ed00329300afe7607873575d36d2fdeb0406496a476e43639185d6917",
+        "comment:007": "02bcfb4715b7c0e42bf5549c751c0c1cc799d5b08205b04ce6d387f7019c9ea6",
+        "comment:008": "cff8739c8b35008ed7580c31221a58c0c49a71dec9bb5d43a532f8a076286cfe",
+        "comment:009": "bfee603d5363927459cbc5a9ecc74aa235a7d06239bad861bd47a0fe97759a0a",
+        "comment:010": "9db780041c085fd15649ecd6ed5f94925944bda489533e1b41991947e3b6aee8",
+        "comment:011": "1eee803fd9b017e79de6ec466f8bd44008a6e0e7fe13b7353bcc6bfb1c8d7b07",
+        "comment:012": "41085f964854388a23bcde7457fc811e1bda9591a7711816e7f5f8b1de13098e",
+        "comment:013": "a690ba863016f0017ef687b891052fede1d78d8e6a16072cb5552a0602004a72",
+        "comment:014": "42cd424fc24293001b895db2e6dae965c109301755a140b084d1f080f260d739",
+        "comment:015": "b15238e4af1507eca42fc12d31067159a8041c4c66a504e7fe2cc9b8b27252d6",
+        "comment:016": "dc8938fc32c4d2bc844c2a9078c0cf815eab80f6ccc5125702c648e47a3e54b3",
+        "comment:017": "bfe97f4c7f769f2b8b7e8ee2a9db75541f169852f02dcb216f2316d6f6be5c27",
+        "comment:018": "9c2f1e482e8a1fbb63112e818489ce1f5c499219783fca6016b2ca7921a67a43"
+      }
+    },
+    "pt/DrugsAlcohol.html": {
+      "source_verified_scopes": [
+        "article:DrugsAlcohol"
+      ],
+      "text_sha256": {
+        "article:DrugsAlcohol": "195c31b651cfe41bcae4f8be497cd440589b700dded483ae96f78db0f1a3cf26"
+      }
+    },
+    "pt/ExTheOnlyOne.html": {
+      "source_verified_scopes": [
+        "article:ExTheOnlyOne"
+      ],
+      "text_sha256": {
+        "article:ExTheOnlyOne": "dd5db0bef33a6cd463a0333f1d637991208a3f173e87e6e2ad5d91b9116606fc"
+      }
+    },
+    "pt/ExWithNewPerson.html": {
+      "source_verified_scopes": [
+        "article:ExWithNewPerson"
+      ],
+      "text_sha256": {
+        "article:ExWithNewPerson": "171c21bb365dabf9c5f78348deb9e012dcb77f6eb1f8c2ad4422876f56f27046"
+      }
+    },
+    "pt/GettingBackTogether.html": {
+      "source_verified_scopes": [
+        "article:GettingBackTogether"
+      ],
+      "text_sha256": {
+        "article:GettingBackTogether": "1aafa3eb63b61731bd7d31c6a574aba7bd3c15107865dcea88ce2251118f9fe5"
+      }
+    },
+    "pt/Health.html": {
+      "source_verified_scopes": [
+        "article:Health"
+      ],
+      "text_sha256": {
+        "article:Health": "b1569834eb62272fe0e23e91e8776e763458cd413786599cc28e23470a8302b3"
+      }
+    },
+    "pt/ImmediateAftermath.html": {
+      "source_verified_scopes": [
+        "article:ImmediateAftermath"
+      ],
+      "text_sha256": {
+        "article:ImmediateAftermath": "a8c23aae7eb181e991926bbb7f58f4cdf75cebb8427b74eb39e402dd7b4e47f0"
+      }
+    },
+    "pt/InitiatingNoContact.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "60c581bf60b40ce3d59d4963fba92837e7816513b9b27ec25560c7ac6c2461a7"
+      }
+    },
+    "pt/InterpretationOfCommunication.html": {
+      "source_verified_scopes": [
+        "article:InterpretationOfCommunication"
+      ],
+      "text_sha256": {
+        "article:InterpretationOfCommunication": "15721377ff01f43d4a2f29263fc674be39ec3bd75a29dd24d9a650d18e368b8a"
+      }
+    },
+    "pt/Intro.html": {
+      "source_verified_scopes": [
+        "article:Intro"
+      ],
+      "text_sha256": {
+        "article:Intro": "499a3207d4a2e84b0e254b9b5d7993402453991917a74e7809fee1ef944b72f6"
+      }
+    },
+    "pt/Language.html": {
+      "source_verified_scopes": [
+        "article:Language"
+      ],
+      "text_sha256": {
+        "article:Language": "3f50cd5a669fe5d79cd4d2cdb15a4753819c5971654e5c725bc3cba95e391e83"
+      }
+    },
+    "pt/MentalWork.html": {
+      "source_verified_scopes": [
+        "article:MentalWork"
+      ],
+      "text_sha256": {
+        "article:MentalWork": "078eb1cfcd789f17b9b2842845074406f3b8d557ac3eae14120977d8a401b7c5"
+      }
+    },
+    "pt/NoContact.html": {
+      "source_verified_scopes": [
+        "article:NoContact"
+      ],
+      "text_sha256": {
+        "article:NoContact": "a61b83888876f2ac7167006da887dcaa6867be4804c208207d6ddcbb2abe5763"
+      }
+    },
+    "pt/PaidGuides.html": {
+      "source_verified_scopes": [
+        "article:PaidGuides"
+      ],
+      "text_sha256": {
+        "article:PaidGuides": "884ff3b48590c30115e5df39c87ef4b7057d64eabdaaec11cf6ffc3d85b3be8e"
+      }
+    },
+    "pt/PainOfRejectionIsReal.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "dfba3f7c90da96e38f93ac383bc0f526cb5b55d4be4a6cccab4f471b008c2488"
+      }
+    },
+    "pt/ReboundRelationships.html": {
+      "source_verified_scopes": [
+        "article:ReboundRelationships"
+      ],
+      "text_sha256": {
+        "article:ReboundRelationships": "0cc4809d60699f83dd14c9e9a1c595dccad3c2269792bc092d247400f6c6cc1b"
+      }
+    },
+    "pt/RemoveAllTraces.html": {
+      "source_verified_scopes": [
+        "article:RemoveAllTraces"
+      ],
+      "text_sha256": {
+        "article:RemoveAllTraces": "046aaa6e6c15e43a232104a97965a8764c57b6f276569b4d6e87d0fbe905d805"
+      }
+    },
+    "pt/Revenge.html": {
+      "source_verified_scopes": [
+        "article:Revenge"
+      ],
+      "text_sha256": {
+        "article:Revenge": "b14db1607f6b6ca88d521ed026510b5a60d237997f0660118eeb9b3d303e7dcc"
+      }
+    },
+    "pt/SpecialOccasionsOfEx.html": {
+      "source_verified_scopes": [
+        "article:Bumping Into Ex-"
+      ],
+      "text_sha256": {
+        "article:Bumping Into Ex-": "efafcce00ccaf1e9ba9de64e371ed84a8e675ee3552de1f9dc6d746735e3810e"
+      }
+    },
+    "pt/Support.html": {
+      "source_verified_scopes": [
+        "article:Support"
+      ],
+      "text_sha256": {
+        "article:Support": "1310a95ad0c7d6c397433931a7f9a67ecb710ab5c172579b34a9201eefa271cf"
+      }
+    },
+    "pt/TimeToRecover.html": {
+      "source_verified_scopes": [
+        "article:RejectionPainIsReal"
+      ],
+      "text_sha256": {
+        "article:RejectionPainIsReal": "d579e6b6a1071ef707c8647a52d9fcd12485de83767ba05c8380043d0e71045e"
+      }
+    },
+    "pt/Topics.html": {
+      "source_verified_scopes": [
+        "card:Intro",
+        "card:Pain_Is_Real",
+        "card:Time_To_Recover_From_Breakup",
+        "card:No_Contact",
+        "card:Initiating_No_Contact",
+        "card:Closure",
+        "card:RemoveAllTraces",
+        "card:InterpretationOfCommunication",
+        "card:BumpingIntoEx",
+        "card:SpecialOccasionsOfEx",
+        "card:ExWithNewPerson",
+        "card:GettingBackTogether",
+        "card:Support",
+        "card:MentalWork",
+        "card:ExTheOnlyOne",
+        "card:Revenge",
+        "card:DrugsAlcohol",
+        "card:Health",
+        "card:Activities",
+        "card:ReboundRelationships",
+        "card:Language",
+        "card:PaidGuides",
+        "card:YouAreNotAlone",
+        "card:CommentsContact",
+        "title"
+      ],
+      "text_sha256": {
+        "card:Intro": "f7de0a116cdda2757e2f6bbabdb5a8626460a8137f52834cb77e1a1e4d451603",
+        "card:Pain_Is_Real": "5a3448c33ba0657db248ea6a18c4614e79b02ef33393f2f6318e534f4b873228",
+        "card:Time_To_Recover_From_Breakup": "2476ca450a385d7c951c991cb6e56b36a111d7457edc47c84dc3963d30fe0747",
+        "card:No_Contact": "70ca52ad2eb97642d43320a60bd984c6b6d1c422678c858c057f784a41506218",
+        "card:Initiating_No_Contact": "c64c6ae4fbba13018d3e33acef7cc6fa78324d64bc2beb0ff4c639c824b8e011",
+        "card:Closure": "51e739a95ade97826bf6379b0801fa780b13b736471fc7a9a0b12e85c610b728",
+        "card:RemoveAllTraces": "f6c0bd74a26a4dcefff9c3f8d80059b0e8248b4dee3b9e2c08e011e91ddb612a",
+        "card:InterpretationOfCommunication": "f167345e8f4595165e85bedc3a4a15373cd7c88af944ee6623b57a63b8b69e76",
+        "card:BumpingIntoEx": "2c402442bf755e3891eea0bc27ec6bd7ffb9c5a730b8b976745f02e78e8b3b53",
+        "card:SpecialOccasionsOfEx": "45e2cdca039d12c995dab74b48e536e5e0d2c9dcc4ae94224784e276e80fa4ae",
+        "card:ExWithNewPerson": "788b348cf32534104e33da7ecfa24b8318d89e9bc2d978a1cdabc80d364ef496",
+        "card:GettingBackTogether": "b2a1170be0132f7409d1511012bb371d8597363fc2d46c9b9eb92901b87f474f",
+        "card:Support": "bae455bddf8f54385d91a55188000476377f0998922a899c3de583c9e0d9c16e",
+        "card:MentalWork": "bc750336257704121d3e40749a7da0a915b2236694199bd348bbe7775a45ec43",
+        "card:ExTheOnlyOne": "b160a590a2edbab1b1ad9b2a3b21d68e3a9b56a7ee942e4a89021a3b2ab55502",
+        "card:Revenge": "f2a354f2553931a927592d079de87288e137398d6f7aadc92b7848b2779dfbcc",
+        "card:DrugsAlcohol": "7974c50bc5f2d6a037c85f72db431907bd217e64996effafd00139d31bfebcd0",
+        "card:Health": "d4bc3ad4f7b6004ba00c31bf0854a8985d6e00a862b797088308cedf6e579fc7",
+        "card:Activities": "f121437ab9b31903c76ff7483f18029f6057cc9af811bb117cb21742610e54b2",
+        "card:ReboundRelationships": "1006bed5a902da474c1f657ce750b291baa6aca44cb077432890a884af856720",
+        "card:Language": "8f1fcc337d4d42d5058b3c5b392418e7169765d863d85ca538c2bdda978992e3",
+        "card:PaidGuides": "304d87d7f195b9e37f32d48044b1c970159d44511b6deb1083ca8ef6791002f2",
+        "card:YouAreNotAlone": "99a2c5236db9e7c02bb6d631b8fa586cf0931c0ba213163a548bd5ed31b19194",
+        "card:CommentsContact": "735b53fee5390c2aeccaed2be4b6551e3068fa9e9bba0ebe323c4442d929c002",
+        "title": "d149335faf5250147cf64c3773c9b44cbee7d026cd99501b5bdc6acd3f973e9e"
+      }
+    },
+    "pt/YouAreNotAlone.html": {
+      "source_verified_scopes": [
+        "article:notAlone",
+        "article:notAloneAbout"
+      ],
+      "text_sha256": {
+        "article:notAlone": "7ef67dbc8bd56b5b9213a432c8bbf6263dfc0f43837930b5214eeff3cca61761",
+        "article:srTW": "f787609093f2b7ca7d41e048cf853c31c7113f9d5cc3589287c87a2af366269d",
+        "article:notAloneAbout": "a83b948e58e59964b156d05a888c1be651d6436a51d28e9c6ae7048eb41c37fb"
+      }
+    },
+    "pt/index.html": {
+      "source_verified_scopes": [
+        "card:Aftermath",
+        "card:Full_BreakupRecovery_Guide"
+      ],
+      "text_sha256": {
+        "card:Aftermath": "82147395c862cf72ba18594f0e8dca37f320200ed61751ee00588422df32e65b",
+        "card:Full_BreakupRecovery_Guide": "5ea85dccee21ffb82ebc3ac586ee15963d4255335734f9e70d22804f5e233e60"
+      }
+    }
+  }
+}
